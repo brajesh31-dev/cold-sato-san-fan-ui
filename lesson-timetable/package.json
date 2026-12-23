@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-lesson-timetable",
+  "version": "0.1.0",
+  "description": "Schedule fictional study and club sessions with start/end times and overlap detection.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "lesson-timetable.css",
+    "lesson-timetable.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "lesson-timetable"
+  }
+}
