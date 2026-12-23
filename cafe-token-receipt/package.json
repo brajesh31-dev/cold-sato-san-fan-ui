@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-cafe-token-receipt",
+  "version": "0.1.0",
+  "description": "Compose a sample caf\u00e9 receipt with fictional token-valued menu items, editable quantities and downloadable JSON. No payments or real transactions.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "cafe-token-receipt.css",
+    "cafe-token-receipt.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "cafe-token-receipt"
+  }
+}
