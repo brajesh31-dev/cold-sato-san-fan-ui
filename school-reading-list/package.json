@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-school-reading-list",
+  "version": "0.1.0",
+  "description": "Organize a sample school library reading list, toggle completion and filter unread or completed titles.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "school-reading-list.css",
+    "school-reading-list.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "school-reading-list"
+  }
+}
