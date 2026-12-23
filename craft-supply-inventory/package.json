@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-craft-supply-inventory",
+  "version": "0.1.0",
+  "description": "Reserve and return sample classroom craft materials with fixed stock limits.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "craft-supply-inventory.css",
+    "craft-supply-inventory.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "craft-supply-inventory"
+  }
+}
