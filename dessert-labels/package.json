@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-dessert-labels",
+  "version": "0.1.0",
+  "description": "Preview a set of printable fictional dessert-name cards and their token labels.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "dessert-labels.css",
+    "dessert-labels.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "dessert-labels"
+  }
+}
