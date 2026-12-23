@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-photo-club-roster",
+  "version": "0.1.0",
+  "description": "Register fictional club members for photography roles, with distinct role assignment and removable entries.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "photo-club-roster.css",
+    "photo-club-roster.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "photo-club-roster"
+  }
+}
