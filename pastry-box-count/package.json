@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-pastry-box-count",
+  "version": "0.1.0",
+  "description": "Calculate imaginary paper packaging boxes for dessert photo tokens, including spare spaces. Not dietary advice.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pastry-box-count.css",
+    "pastry-box-count.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "pastry-box-count"
+  }
+}
