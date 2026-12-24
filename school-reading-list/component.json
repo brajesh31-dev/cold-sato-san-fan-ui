@@ -1,0 +1,18 @@
+{
+  "slug": "school-reading-list",
+  "title": "School Reading List",
+  "category": "School",
+  "description": "Organize a sample school library reading list, toggle completion and filter unread or completed titles.",
+  "package": "@brajesh31-dev/cold-sato-san-school-reading-list",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "school-reading-list.css",
+  "script": "school-reading-list.js",
+  "art": "assets/school-reading-list.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
