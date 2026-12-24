@@ -1,0 +1,20 @@
+{
+  "component": "school-reading-list",
+  "title": "School Reading List",
+  "description": "Mark the first sample title read and view only finished titles.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#books input:first-of-type"
+    },
+    {
+      "kind": "value",
+      "selector": "#filter",
+      "value": "Read"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 READ"
+  }
+}
