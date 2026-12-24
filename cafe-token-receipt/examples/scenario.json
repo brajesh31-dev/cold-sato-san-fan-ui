@@ -1,0 +1,19 @@
+{
+  "component": "cafe-token-receipt",
+  "title": "Cafe Token Receipt",
+  "description": "Add Tea twice; the two-unit fictional receipt totals four tokens without any payment.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#total",
+    "text": "4 tokens"
+  }
+}
