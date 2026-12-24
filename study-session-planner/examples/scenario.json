@@ -1,0 +1,20 @@
+{
+  "component": "study-session-planner",
+  "title": "Study Session Planner",
+  "description": "Add a twenty-minute sample task and reduce the daily budget to fifteen; the over-budget indicator updates.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#budget",
+      "value": "15"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "20/15 MINUTES · OVER"
+  }
+}
