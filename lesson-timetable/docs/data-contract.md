@@ -18,3 +18,16 @@ Initial summary: **0 SESSIONS**. The source uses ephemeral local page state. Do 
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `2 SESSIONS`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## State transitions and invariants
+
+Array subject/start/end. Trim subject; require times and start<end. Overlap when proposed start<existing end AND proposed end>existing start; order by start.
+
+| Observable baseline | Expected |
+| --- | --- |
+| Initial summary | 0 SESSIONS |
+| Example assertion target | #summary |
+| Example expected text | 2 SESSIONS |
+| Export boundary | No export or external calendar. |
+
+Private in-page state is not an exported API. Treat selectors and displayed summary as observable integration points. A changed default, label or option needs coordinated updates to actual UI, DOM contract, typed selector definitions, fixture and independent behavioral tests. Never revise expected state just to hide a regression.
