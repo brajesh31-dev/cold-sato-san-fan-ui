@@ -1,0 +1,18 @@
+{
+  "slug": "cookie-shape-print",
+  "title": "Cookie Shape Print",
+  "category": "Studio",
+  "description": "Preview original decorative cookie shapes as a printable paper sticker design, choosing shape, color and number.",
+  "package": "@brajesh31-dev/cold-sato-san-cookie-shape-print",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "cookie-shape-print.css",
+  "script": "cookie-shape-print.js",
+  "art": "assets/cookie-shape-print.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
