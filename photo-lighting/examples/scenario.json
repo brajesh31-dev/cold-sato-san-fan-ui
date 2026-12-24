@@ -1,0 +1,21 @@
+{
+  "component": "photo-lighting",
+  "title": "Photo Lighting",
+  "description": "Change the preview to 125 percent brightness and thirty percent warmth. Reset returns the neutral view.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#bright",
+      "value": "125"
+    },
+    {
+      "kind": "value",
+      "selector": "#warm",
+      "value": "30"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "125% BRIGHT · 30% WARM"
+  }
+}
