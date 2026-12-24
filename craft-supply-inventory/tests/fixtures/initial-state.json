@@ -1,0 +1,21 @@
+{
+  "summary": "15 AVAILABLE",
+  "status": "",
+  "controls": {
+    "item": {
+      "value": "Paper",
+      "checked": null,
+      "disabled": false
+    },
+    "reserve": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "return": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
