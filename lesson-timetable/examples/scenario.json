@@ -1,0 +1,34 @@
+{
+  "component": "lesson-timetable",
+  "title": "Lesson Timetable",
+  "description": "Add original photo club session, then another non-overlapping fictional session.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#subject",
+      "value": "Study club"
+    },
+    {
+      "kind": "value",
+      "selector": "#start",
+      "value": "16:00"
+    },
+    {
+      "kind": "value",
+      "selector": "#end",
+      "value": "16:30"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 SESSIONS"
+  }
+}
