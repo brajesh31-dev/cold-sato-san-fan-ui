@@ -18,3 +18,16 @@ Initial summary: **0/60 MINUTES**. The source uses ephemeral local page state. D
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `20/15 MINUTES · OVER`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## State transitions and invariants
+
+Array task/minutes, title trimmed, integer minutes 1–120, budget integer 1–240. Sum; OVER when total exceeds budget, not a hard rejection.
+
+| Observable baseline | Expected |
+| --- | --- |
+| Initial summary | 0/60 MINUTES |
+| Example assertion target | #summary |
+| Example expected text | 20/15 MINUTES · OVER |
+| Export boundary | No timer, reminder, persistence or export. |
+
+Private in-page state is not an exported API. Treat selectors and displayed summary as observable integration points. A changed default, label or option needs coordinated updates to actual UI, DOM contract, typed selector definitions, fixture and independent behavioral tests. Never revise expected state just to hide a regression.
