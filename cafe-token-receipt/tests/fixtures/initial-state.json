@@ -1,0 +1,21 @@
+{
+  "summary": "0 ITEMS",
+  "status": "",
+  "controls": {
+    "item": {
+      "value": "Tea",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
