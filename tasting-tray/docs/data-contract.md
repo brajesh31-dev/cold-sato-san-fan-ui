@@ -21,3 +21,16 @@ Initial summary: **0/3 PLATES**. The source uses ephemeral local page state. Do 
 - `#status` (p, role=status)
 
 The executable example expects `#total` to become `5/12 tokens`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## State transitions and invariants
+
+Five dessert indices with token prices 5, 4, 3, 5, 2; three slots, null is empty. Successful placements, clears and reset save previous tray snapshots. Recomputed total must not exceed twelve.
+
+| Observable baseline | Expected |
+| --- | --- |
+| Initial summary | 0/3 PLATES |
+| Example assertion target | #total |
+| Example expected text | 5/12 tokens |
+| Export boundary | No export; reload clears tray and undo history. |
+
+Private in-page state is not an exported API. Treat selectors and displayed summary as observable integration points. A changed default, label or option needs coordinated updates to actual UI, DOM contract, typed selector definitions, fixture and independent behavioral tests. Never revise expected state just to hide a regression.
