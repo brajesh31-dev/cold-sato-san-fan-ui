@@ -1,0 +1,21 @@
+{
+  "summary": "6 PRINTS · 2 COLUMNS",
+  "status": "",
+  "controls": {
+    "cols": {
+      "value": "2",
+      "checked": null,
+      "disabled": false
+    },
+    "gap": {
+      "value": "7",
+      "checked": null,
+      "disabled": false
+    },
+    "count": {
+      "value": "6",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
