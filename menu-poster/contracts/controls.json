@@ -1,0 +1,60 @@
+{
+  "component": "menu-poster",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "type": "text",
+      "label": "Headline",
+      "value": "Sweet Afternoon",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "sub",
+      "tag": "input",
+      "type": "text",
+      "label": "Subtitle",
+      "value": "Tea and photo prints",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "theme",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Theme",
+      "value": "Blue",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Blue",
+          "label": "Blue"
+        },
+        {
+          "value": "Pink",
+          "label": "Pink"
+        },
+        {
+          "value": "Caramel",
+          "label": "Caramel"
+        }
+      ]
+    }
+  ]
+}
