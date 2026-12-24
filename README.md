@@ -17,6 +17,7 @@ A sugar-blue and caramel café photography editorial inspired by The Cold Sato-s
 - [Installation and packages](#installation-and-packages)
 - [Component catalog](#component-catalog)
 - [Embedding and examples](#embedding-and-examples)
+- [Worked tutorials and practical guides](#worked-tutorials-and-practical-guides)
 - [Architecture](#architecture)
 - [Accessibility and privacy](#accessibility-and-privacy)
 - [Testing and quality](#testing-and-quality)
@@ -106,6 +107,22 @@ Each panel has an executable local example that loads its standalone HTML in an 
 ```
 
 See [examples guide](docs/EXAMPLES.md) and [architecture](docs/ARCHITECTURE.md). A machine-readable [catalog](catalog.json) links every component, independent package, fixture and test.
+
+## Worked tutorials and practical guides
+
+| Guide | What you actually exercise |
+| --- | --- |
+| [Café composition](docs/TUTORIAL_CAFE.md) | 12-token tray constraint, FIFO tickets, duplicate labels, fictional receipt |
+| [Photography proofs](docs/TUTORIAL_PHOTO.md) | Selection/filter state, true crop transform, lighting, captions and frame layout |
+| [School and studio](docs/TUTORIAL_STUDIO.md) | Unique roles, overlap rejection, bounded supplies, SVG décor and local notes |
+| [Accessibility review](docs/ACCESSIBILITY.md) | Keyboard, focus, disabled states, textual feedback and responsive layout |
+| [Theme customization](docs/THEME_CUSTOMIZATION.md) | Real per-panel token values, readable state and neutral artwork rights |
+| [Runtime and performance](docs/PERFORMANCE.md) | Local loading paths, rendering boundaries and reproducible measurements |
+| [Architecture decisions](docs/ARCHITECTURE_DECISIONS.md) | Independent native panels, fixture contracts and dual distribution decision |
+| [Issue triage runbook](docs/TRIAGE_RUNBOOK.md) | Locate failed layer and reproduce real bugs, assess fixes without artificial issues |
+| [FAQ](docs/FAQ.md) | Persistent-state boundaries, install questions, fictional model limitations |
+
+Each panel links its own usage, accessibility, integration, data-contract, troubleshooting and design guide. Together they distinguish the demonstrated behavior, rejected inputs and observed state from a purely visual mock-up. These examples can be run with no external service.
 
 ## Architecture
 
