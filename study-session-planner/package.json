@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-study-session-planner",
+  "version": "0.1.0",
+  "description": "Build an imaginary study session plan with assigned study task cards and a daily time budget. No health advice.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "study-session-planner.css",
+    "study-session-planner.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "study-session-planner"
+  }
+}
