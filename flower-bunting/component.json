@@ -1,0 +1,18 @@
+{
+  "slug": "flower-bunting",
+  "title": "Flower Bunting",
+  "category": "Studio",
+  "description": "Design decorative paper bunting with alternating flower and pennant motifs for a café photo backdrop.",
+  "package": "@brajesh31-dev/cold-sato-san-flower-bunting",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "flower-bunting.css",
+  "script": "flower-bunting.js",
+  "art": "assets/flower-bunting.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
