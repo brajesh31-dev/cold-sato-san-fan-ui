@@ -1,0 +1,18 @@
+{
+  "slug": "cafe-sticker-journal",
+  "title": "Cafe Sticker Journal",
+  "category": "Studio",
+  "description": "Create fictional café photo notes with date, sticker motif and caption, search saved entries and download the local archive.",
+  "package": "@brajesh31-dev/cold-sato-san-cafe-sticker-journal",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "cafe-sticker-journal.css",
+  "script": "cafe-sticker-journal.js",
+  "art": "assets/cafe-sticker-journal.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
