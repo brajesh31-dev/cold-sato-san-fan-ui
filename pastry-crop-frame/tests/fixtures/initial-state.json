@@ -1,0 +1,26 @@
+{
+  "summary": "1/1 · 100%",
+  "status": "",
+  "controls": {
+    "ratio": {
+      "value": "1/1",
+      "checked": null,
+      "disabled": false
+    },
+    "zoom": {
+      "value": "100",
+      "checked": null,
+      "disabled": false
+    },
+    "x": {
+      "value": "50",
+      "checked": null,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
