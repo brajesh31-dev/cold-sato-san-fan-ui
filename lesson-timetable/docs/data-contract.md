@@ -1,0 +1,20 @@
+# Lesson Timetable: data and state
+
+Schedule fictional study and club sessions with start/end times and overlap detection.
+
+Initial summary: **0 SESSIONS**. The source uses ephemeral local page state. Do not rely on state surviving refresh or use these fictional controls as records of real people.
+
+## Input targets
+
+- `#subject` (input, Subject)
+- `#start` (input, Start)
+- `#end` (input, End)
+- `#add` (button, Schedule session)
+
+## Application outputs
+
+- `#summary` (span)
+- `#schedule` (div)
+- `#status` (p, role=status)
+
+The executable example expects `#summary` to become `2 SESSIONS`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
