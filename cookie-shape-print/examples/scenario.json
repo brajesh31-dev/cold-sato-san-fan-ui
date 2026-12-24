@@ -1,0 +1,21 @@
+{
+  "component": "cookie-shape-print",
+  "title": "Cookie Shape Print",
+  "description": "Create five decorative paper stars in the printable sticker preview.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#shape",
+      "value": "Star"
+    },
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "5"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "5 STAR STICKERS"
+  }
+}
