@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/cold-sato-san-polaroid-caption",
   "version": "0.1.0",
-  "description": "Edit a real caption and date below an original caf\u00e9 illustration on a decorative photo print, with alignment and an immediate print preview.",
+  "description": "Edit a real caption and date below an original café illustration on a decorative photo print, with alignment and an immediate print preview.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -9,11 +9,19 @@
     "polaroid-caption.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
     "directory": "polaroid-caption"
-  }
+  },
+  "private": true
 }
