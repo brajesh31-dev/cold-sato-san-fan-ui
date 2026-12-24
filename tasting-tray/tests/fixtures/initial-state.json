@@ -1,0 +1,31 @@
+{
+  "summary": "0/3 PLATES",
+  "status": "",
+  "controls": {
+    "slot": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "place": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "remove": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "undo": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
