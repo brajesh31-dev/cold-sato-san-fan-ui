@@ -1,0 +1,21 @@
+{
+  "summary": "0 LABELS",
+  "status": "",
+  "controls": {
+    "name": {
+      "value": "Berry tart",
+      "checked": null,
+      "disabled": false
+    },
+    "value": {
+      "value": "4",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
