@@ -1,0 +1,81 @@
+{
+  "component": "photo-club-roster",
+  "controls": [
+    {
+      "id": "member",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Member",
+      "value": "Koharu",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Koharu",
+          "label": "Koharu"
+        },
+        {
+          "value": "Sota",
+          "label": "Sota"
+        },
+        {
+          "value": "Hana",
+          "label": "Hana"
+        },
+        {
+          "value": "Riku",
+          "label": "Riku"
+        }
+      ]
+    },
+    {
+      "id": "role",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Role",
+      "value": "Print editor",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Print editor",
+          "label": "Print editor"
+        },
+        {
+          "value": "Caption writer",
+          "label": "Caption writer"
+        },
+        {
+          "value": "Album curator",
+          "label": "Album curator"
+        },
+        {
+          "value": "Prop arranger",
+          "label": "Prop arranger"
+        }
+      ]
+    },
+    {
+      "id": "assign",
+      "tag": "button",
+      "type": "submit",
+      "label": "Assign role",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
