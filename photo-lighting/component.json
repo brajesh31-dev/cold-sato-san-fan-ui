@@ -1,0 +1,18 @@
+{
+  "slug": "photo-lighting",
+  "title": "Photo Lighting",
+  "category": "Photo",
+  "description": "Preview a real lighting-style effect on the original café still life with brightness and warmth controls.",
+  "package": "@brajesh31-dev/cold-sato-san-photo-lighting",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "photo-lighting.css",
+  "script": "photo-lighting.js",
+  "art": "assets/photo-lighting.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
