@@ -1,0 +1,21 @@
+{
+  "summary": "4 CIRCLE STICKERS",
+  "status": "",
+  "controls": {
+    "shape": {
+      "value": "Circle",
+      "checked": null,
+      "disabled": false
+    },
+    "color": {
+      "value": "#cf995f",
+      "checked": null,
+      "disabled": false
+    },
+    "count": {
+      "value": "4",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
