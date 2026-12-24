@@ -1,0 +1,18 @@
+{
+  "slug": "print-sheet-layout",
+  "title": "Print Sheet Layout",
+  "category": "Photo",
+  "description": "Lay out decorative sample print thumbnails into two or three columns, change spacing, and preview the selected page grid.",
+  "package": "@brajesh31-dev/cold-sato-san-print-sheet-layout",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "print-sheet-layout.css",
+  "script": "print-sheet-layout.js",
+  "art": "assets/print-sheet-layout.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
