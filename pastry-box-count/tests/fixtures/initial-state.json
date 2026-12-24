@@ -1,0 +1,16 @@
+{
+  "summary": "VALID",
+  "status": "",
+  "controls": {
+    "count": {
+      "value": "17",
+      "checked": null,
+      "disabled": false
+    },
+    "cap": {
+      "value": "6",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
