@@ -1,0 +1,19 @@
+{
+  "component": "tasting-tray",
+  "title": "Tasting Tray",
+  "description": "Choose Strawberry shortcake and place it in Plate A. Five fictional tokens are counted against the 12-token budget.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Select Strawberry shortcake\"]"
+    },
+    {
+      "kind": "click",
+      "selector": "#place"
+    }
+  ],
+  "expected": {
+    "selector": "#total",
+    "text": "5/12 tokens"
+  }
+}
