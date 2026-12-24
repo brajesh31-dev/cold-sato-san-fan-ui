@@ -1,0 +1,74 @@
+{
+  "component": "pastry-crop-frame",
+  "controls": [
+    {
+      "id": "ratio",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Frame ratio",
+      "value": "1/1",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "1/1",
+          "label": "Square"
+        },
+        {
+          "value": "4/3",
+          "label": "Landscape"
+        },
+        {
+          "value": "3/4",
+          "label": "Portrait"
+        }
+      ]
+    },
+    {
+      "id": "zoom",
+      "tag": "input",
+      "type": "range",
+      "label": "Zoom",
+      "value": "100",
+      "checked": null,
+      "disabled": false,
+      "min": "100",
+      "max": "180",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "x",
+      "tag": "input",
+      "type": "range",
+      "label": "Horizontal position",
+      "value": "50",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "100",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export crop",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
