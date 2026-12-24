@@ -1,0 +1,21 @@
+{
+  "summary": "100% BRIGHT · 0% WARM",
+  "status": "",
+  "controls": {
+    "bright": {
+      "value": "100",
+      "checked": null,
+      "disabled": false
+    },
+    "warm": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
