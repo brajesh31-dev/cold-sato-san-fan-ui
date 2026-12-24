@@ -18,3 +18,16 @@ Initial summary: **0 WAITING**. The source uses ephemeral local page state. Do n
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `1 WAITING`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## State transitions and invariants
+
+Waiting queue contains objects id/item with incrementing IDs. Completion shifts first item into history; undo prepends the latest completed item.
+
+| Observable baseline | Expected |
+| --- | --- |
+| Initial summary | 0 WAITING |
+| Example assertion target | #summary |
+| Example expected text | 1 WAITING |
+| Export boundary | No order service, real purchase or export. |
+
+Private in-page state is not an exported API. Treat selectors and displayed summary as observable integration points. A changed default, label or option needs coordinated updates to actual UI, DOM contract, typed selector definitions, fixture and independent behavioral tests. Never revise expected state just to hide a regression.
