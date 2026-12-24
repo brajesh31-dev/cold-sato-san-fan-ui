@@ -1,0 +1,21 @@
+{
+  "component": "print-sheet-layout",
+  "title": "Print Sheet Layout",
+  "description": "Set three columns and seven sample prints; the actual decorative thumbnail grid reflows.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#cols",
+      "value": "3"
+    },
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "7"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "7 PRINTS · 3 COLUMNS"
+  }
+}
