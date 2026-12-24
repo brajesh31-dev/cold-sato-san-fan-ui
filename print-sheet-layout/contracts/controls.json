@@ -1,0 +1,56 @@
+{
+  "component": "print-sheet-layout",
+  "controls": [
+    {
+      "id": "cols",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Columns",
+      "value": "2",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "2",
+          "label": "Two"
+        },
+        {
+          "value": "3",
+          "label": "Three"
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "tag": "input",
+      "type": "range",
+      "label": "Spacing",
+      "value": "7",
+      "checked": null,
+      "disabled": false,
+      "min": "2",
+      "max": "18",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "number",
+      "label": "Print count",
+      "value": "6",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "9",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
