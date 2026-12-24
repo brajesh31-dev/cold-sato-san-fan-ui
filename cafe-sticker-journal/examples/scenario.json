@@ -1,0 +1,20 @@
+{
+  "component": "cafe-sticker-journal",
+  "title": "Cafe Sticker Journal",
+  "description": "Save the sample note and search for window, hiding the unrelated note without deletion.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#save"
+    },
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "window"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "0/1 NOTES"
+  }
+}
