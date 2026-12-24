@@ -1,0 +1,18 @@
+{
+  "slug": "pastry-crop-frame",
+  "title": "Pastry Crop Frame",
+  "category": "Photo",
+  "description": "Preview a genuine crop of the original still-life illustration using frame ratio, zoom and horizontal position; export the crop settings.",
+  "package": "@brajesh31-dev/cold-sato-san-pastry-crop-frame",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "pastry-crop-frame.css",
+  "script": "pastry-crop-frame.js",
+  "art": "assets/pastry-crop-frame.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
