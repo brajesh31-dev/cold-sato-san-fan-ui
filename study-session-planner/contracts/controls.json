@@ -1,0 +1,61 @@
+{
+  "component": "study-session-planner",
+  "controls": [
+    {
+      "id": "task",
+      "tag": "input",
+      "type": "text",
+      "label": "Task",
+      "value": "Read notes",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "minutes",
+      "tag": "input",
+      "type": "number",
+      "label": "Minutes",
+      "value": "20",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "120",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "budget",
+      "tag": "input",
+      "type": "number",
+      "label": "Time budget",
+      "value": "60",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "240",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add task",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
