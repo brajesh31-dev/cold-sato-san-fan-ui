@@ -1,6 +1,6 @@
 # School Reading List: visual tokens
 
-Design chapter: **School**. Ivory rice paper, indigo-black ink, vermilion and lavender accents support the illustrated archive motif. Preserve the distinction between the decorative visual scene and the native interactive controls.
+Design chapter: **School**. Sugar-blue, cream, pink and caramel accents support the hand-inked café photography editorial motif. Preserve the distinction between the decorative visual scene and the native interactive controls.
 
 ## On-file custom properties
 
@@ -12,3 +12,7 @@ Design chapter: **School**. Ivory rice paper, indigo-black ink, vermilion and la
 - `--gold`: `#cf995f`
 
 The machine-readable [design tokens](../design/tokens.json) mirror the CSS, so compare changes against that file. Apply your own CSS overrides after the component stylesheet. Do not change disabled, focus-visible or feedback states solely for aesthetics. The package does not convey rights to anime artwork.
+
+## Visual state and customization
+
+Checkboxes have wrapping title labels. Tab/Space, native filter. Recheck focus after toggling if filtered view removes element. Blank Read after Clear is expected. Use the actual custom properties listed above as override targets, while preserving text contrast, native controls and focus treatment. Compare the fixture at desktop and mobile widths after changing CSS. The optional software-only edition uses neutral SVG substitution; it does not grant redistribution rights for the original fan illustration.
