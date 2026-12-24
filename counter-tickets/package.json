@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/cold-sato-san-counter-tickets",
   "version": "0.1.0",
-  "description": "Create fictional caf\u00e9 counter tickets, mark the next ticket ready and undo completion.",
+  "description": "Create fictional café counter tickets, mark the next ticket ready and undo completion.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -9,11 +9,19 @@
     "counter-tickets.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
     "directory": "counter-tickets"
-  }
+  },
+  "private": true
 }
