@@ -1,0 +1,56 @@
+{
+  "component": "flower-bunting",
+  "controls": [
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "range",
+      "label": "Flags",
+      "value": "6",
+      "checked": null,
+      "disabled": false,
+      "min": "3",
+      "max": "12",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "color",
+      "tag": "input",
+      "type": "color",
+      "label": "Paper color",
+      "value": "#e0a4b6",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "motif",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Motif",
+      "value": "Flower",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Flower",
+          "label": "Flower"
+        },
+        {
+          "value": "Triangle",
+          "label": "Triangle"
+        }
+      ]
+    }
+  ]
+}
