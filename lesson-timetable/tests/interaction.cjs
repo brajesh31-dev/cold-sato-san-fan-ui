@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict');
+// Behavioral assertions for this component only. See tools/test-components.cjs for the shared runner.
+module.exports={name:"lesson-timetable",run:async(page,downloadFile)=>{await page.locator('#add').click();await page.locator('#subject').fill('Study club');await page.locator('#add').click();assert.match(await page.locator('#status').textContent(),/overlapping/);assert.equal(await page.locator('#summary').textContent(),'1 SESSIONS');await page.locator('#start').fill('16:00');await page.locator('#end').fill('16:30');await page.locator('#add').click();assert.equal(await page.locator('#summary').textContent(),'2 SESSIONS');}};
