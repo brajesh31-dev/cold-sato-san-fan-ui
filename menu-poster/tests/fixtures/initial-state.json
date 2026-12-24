@@ -1,0 +1,21 @@
+{
+  "summary": "POSTER READY",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "Sweet Afternoon",
+      "checked": null,
+      "disabled": false
+    },
+    "sub": {
+      "value": "Tea and photo prints",
+      "checked": null,
+      "disabled": false
+    },
+    "theme": {
+      "value": "Blue",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
