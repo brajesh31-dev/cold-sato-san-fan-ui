@@ -1,0 +1,18 @@
+{
+  "slug": "table-settings",
+  "title": "Table Settings",
+  "category": "Cafe",
+  "description": "Arrange distinct decorative table-setting tokens in four imaginary table places.",
+  "package": "@brajesh31-dev/cold-sato-san-table-settings",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "table-settings.css",
+  "script": "table-settings.js",
+  "art": "assets/table-settings.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
