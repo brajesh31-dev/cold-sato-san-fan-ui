@@ -1,0 +1,26 @@
+{
+  "summary": "0/60 MINUTES",
+  "status": "",
+  "controls": {
+    "task": {
+      "value": "Read notes",
+      "checked": null,
+      "disabled": false
+    },
+    "minutes": {
+      "value": "20",
+      "checked": null,
+      "disabled": false
+    },
+    "budget": {
+      "value": "60",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
