@@ -19,3 +19,16 @@ Initial summary: **1/1 · 100%**. The source uses ephemeral local page state. Do
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `3/4 · 150%`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## State transitions and invariants
+
+Ratio string, numeric zoom, x origin are read from inputs. CSS aspectRatio controls frame; transform scales original illustration; transformOrigin x% 50%.
+
+| Observable baseline | Expected |
+| --- | --- |
+| Initial summary | 1/1 · 100% |
+| Example assertion target | #summary |
+| Example expected text | 3/4 · 150% |
+| Export boundary | pastry-crop.json exports ratio,zoom,x metadata, not a cropped bitmap. |
+
+Private in-page state is not an exported API. Treat selectors and displayed summary as observable integration points. A changed default, label or option needs coordinated updates to actual UI, DOM contract, typed selector definitions, fixture and independent behavioral tests. Never revise expected state just to hide a regression.
