@@ -1,0 +1,88 @@
+{
+  "component": "tasting-tray",
+  "controls": [
+    {
+      "id": "slot",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Tray space",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "Plate A"
+        },
+        {
+          "value": "1",
+          "label": "Plate B"
+        },
+        {
+          "value": "2",
+          "label": "Plate C"
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "tag": "button",
+      "type": "submit",
+      "label": "Place dessert",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "remove",
+      "tag": "button",
+      "type": "submit",
+      "label": "Clear selected plate",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo tray edit",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reset tray",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
