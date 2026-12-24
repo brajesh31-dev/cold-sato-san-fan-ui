@@ -17,3 +17,16 @@ Initial summary: **VALID**. The source uses ephemeral local page state. Do not r
 - `#status` (p, role=status)
 
 The executable example expects `#spaces` to become `0 spare spaces`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## State transitions and invariants
+
+Count integer 0–100 inclusive, capacity integer 1–12. Boxes=ceil(count/capacity); spare=boxes×capacity−count. Invalid fields clear result and report INVALID.
+
+| Observable baseline | Expected |
+| --- | --- |
+| Initial summary | VALID |
+| Example assertion target | #spaces |
+| Example expected text | 0 spare spaces |
+| Export boundary | No export or real packaging advice. |
+
+Private in-page state is not an exported API. Treat selectors and displayed summary as observable integration points. A changed default, label or option needs coordinated updates to actual UI, DOM contract, typed selector definitions, fixture and independent behavioral tests. Never revise expected state just to hide a regression.
