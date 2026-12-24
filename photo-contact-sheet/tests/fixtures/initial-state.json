@@ -1,0 +1,16 @@
+{
+  "summary": "0/6 SELECTED",
+  "status": "",
+  "controls": {
+    "only": {
+      "value": "on",
+      "checked": false,
+      "disabled": false
+    },
+    "export": {
+      "value": "",
+      "checked": null,
+      "disabled": true
+    }
+  }
+}
