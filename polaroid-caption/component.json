@@ -1,0 +1,18 @@
+{
+  "slug": "polaroid-caption",
+  "title": "Polaroid Caption",
+  "category": "Photo",
+  "description": "Edit a real caption and date below an original café illustration on a decorative photo print, with alignment and an immediate print preview.",
+  "package": "@brajesh31-dev/cold-sato-san-polaroid-caption",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "polaroid-caption.css",
+  "script": "polaroid-caption.js",
+  "art": "assets/polaroid-caption.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
