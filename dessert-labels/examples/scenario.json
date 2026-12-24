@@ -1,0 +1,19 @@
+{
+  "component": "dessert-labels",
+  "title": "Dessert Labels",
+  "description": "Try adding the same Berry tart label twice. Duplicate labels are rejected.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 LABELS"
+  }
+}
