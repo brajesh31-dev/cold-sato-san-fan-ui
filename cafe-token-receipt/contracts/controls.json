@@ -1,0 +1,60 @@
+{
+  "component": "cafe-token-receipt",
+  "controls": [
+    {
+      "id": "item",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Menu item",
+      "value": "Tea",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Tea",
+          "label": "Tea"
+        },
+        {
+          "value": "Cookie",
+          "label": "Cookie"
+        },
+        {
+          "value": "Cake",
+          "label": "Cake"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add item",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export receipt",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
