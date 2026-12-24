@@ -1,0 +1,16 @@
+{
+  "summary": "PRINT READY",
+  "status": "",
+  "controls": {
+    "caption": {
+      "value": "Tea at the window",
+      "checked": null,
+      "disabled": false
+    },
+    "align": {
+      "value": "left",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
