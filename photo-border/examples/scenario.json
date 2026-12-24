@@ -1,0 +1,21 @@
+{
+  "component": "photo-border",
+  "title": "Photo Border",
+  "description": "Adjust the mat thickness and round corners of the illustrated photo frame.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "20"
+    },
+    {
+      "kind": "value",
+      "selector": "#radius",
+      "value": "30"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "20PX MAT · 30PX CORNER"
+  }
+}
