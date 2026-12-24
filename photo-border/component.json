@@ -1,0 +1,18 @@
+{
+  "slug": "photo-border",
+  "title": "Photo Border",
+  "category": "Photo",
+  "description": "Preview a real decorative photo frame with border color, width and corner radius around original café art.",
+  "package": "@brajesh31-dev/cold-sato-san-photo-border",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "photo-border.css",
+  "script": "photo-border.js",
+  "art": "assets/photo-border.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
