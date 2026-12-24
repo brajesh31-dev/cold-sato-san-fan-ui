@@ -20,3 +20,11 @@ npm install @brajesh31-dev/cold-sato-san-pastry-crop-frame@0.1.0 --registry=http
 ```
 
 The HTML, CSS and JS are sibling files. Keep their relative paths and asset directory intact; do not import the script as a framework package. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
+
+## Run the actual fixture
+
+Serve the repository root with a local HTTP server and visit http://127.0.0.1:8080/pastry-crop-frame/examples/. Wait for Ready and press **Run sample**. The JSON fixture exercises real elements and tests text at #summary against 3/4 · 150%.
+
+A programmatic value assignment does not itself fire native form events; the tested harness dispatches bubbling input and change and invokes actual buttons. Keep component-specific options and asset paths intact. The full behavioral scenario checks additional transitions independently.
+
+After local archive installation, use node_modules/@brajesh31-dev/cold-sato-san-pastry-crop-frame/index.html, keeping its CSS, JavaScript and asset siblings. Serve the containing package folder to run its HTTP-backed examples. The optional code-only registry edition uses neutral artwork; substitute only appropriately licensed visuals.
