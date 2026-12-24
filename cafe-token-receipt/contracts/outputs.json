@@ -1,0 +1,25 @@
+{
+  "component": "cafe-token-receipt",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "lines",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "total",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
