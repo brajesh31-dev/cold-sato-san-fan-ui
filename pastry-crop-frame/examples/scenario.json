@@ -1,0 +1,21 @@
+{
+  "component": "pastry-crop-frame",
+  "title": "Pastry Crop Frame",
+  "description": "Change the real crop ratio and zoom for the original photo illustration; export crop settings separately.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#ratio",
+      "value": "3/4"
+    },
+    {
+      "kind": "value",
+      "selector": "#zoom",
+      "value": "150"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "3/4 · 150%"
+  }
+}
