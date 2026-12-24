@@ -1,0 +1,23 @@
+{
+  "component": "photo-contact-sheet",
+  "title": "Photo Contact Sheet",
+  "description": "Choose Berry cake and Tea cup and view only selected proofs.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#proofs button:nth-child(2)"
+    },
+    {
+      "kind": "click",
+      "selector": "#proofs button:nth-child(3)"
+    },
+    {
+      "kind": "click",
+      "selector": "#only"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/6 SELECTED"
+  }
+}
