@@ -1,0 +1,18 @@
+{
+  "slug": "cafe-token-receipt",
+  "title": "Cafe Token Receipt",
+  "category": "Cafe",
+  "description": "Compose a sample café receipt with fictional token-valued menu items, editable quantities and downloadable JSON. No payments or real transactions.",
+  "package": "@brajesh31-dev/cold-sato-san-cafe-token-receipt",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "cafe-token-receipt.css",
+  "script": "cafe-token-receipt.js",
+  "art": "assets/cafe-token-receipt.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
