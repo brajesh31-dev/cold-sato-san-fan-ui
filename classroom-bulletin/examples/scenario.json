@@ -1,0 +1,21 @@
+{
+  "component": "classroom-bulletin",
+  "title": "Classroom Bulletin",
+  "description": "Rename the local notice and clear the required message; not ready for preview until complete.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Cafe photo day"
+    },
+    {
+      "kind": "value",
+      "selector": "#message",
+      "value": ""
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "INCOMPLETE"
+  }
+}
