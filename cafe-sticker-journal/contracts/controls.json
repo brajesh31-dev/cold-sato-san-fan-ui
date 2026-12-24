@@ -1,0 +1,102 @@
+{
+  "component": "cafe-sticker-journal",
+  "controls": [
+    {
+      "id": "date",
+      "tag": "input",
+      "type": "date",
+      "label": "Date",
+      "value": "2026-12-24",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "caption",
+      "tag": "textarea",
+      "type": "textarea",
+      "label": "Caption",
+      "value": "A quiet cafe.",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "sticker",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Sticker",
+      "value": "✿",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "✿",
+          "label": "✿"
+        },
+        {
+          "value": "♡",
+          "label": "♡"
+        },
+        {
+          "value": "✧",
+          "label": "✧"
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "type": "submit",
+      "label": "Save note",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "search",
+      "tag": "input",
+      "type": "search",
+      "label": "Search",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "type": "submit",
+      "label": "Export journal",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
