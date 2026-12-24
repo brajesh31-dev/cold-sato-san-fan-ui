@@ -1,0 +1,17 @@
+# Flower Bunting: accessibility review
+
+Use Tab to reach native form controls, Enter or Space for buttons and standard arrow keys for selections, color and range controls. Keyboard operation is exercised in [the browser scenario](../tests/interaction.cjs) where relevant. Test again at 930, 390 and 320 CSS pixels, including reduced motion.
+
+## Actual control inventory
+
+- `#count` (input, Flags)
+- `#color` (input, Paper color)
+- `#motif` (select, Motif); options: Flower, Triangle
+
+## Feedback to verify
+
+- `#summary` (span)
+- `#bunting` (svg)
+- `#status` (p, role=status)
+
+In the sample, `#summary` must expose 8 TRIANGLE FLAGS. Verify that focus remains visible, the panel has no horizontal overflow, and status updates are understandable without the decorative fan artwork. This is a manual-review guide, not a claim of WCAG certification. Report an accessibility defect in the repository's accessibility issue form.
