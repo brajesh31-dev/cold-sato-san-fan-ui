@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-dessert-memory",
+  "version": "0.1.0",
+  "description": "Match four original dessert-themed card pairs with keyboard access, attempt counting and restart.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "dessert-memory.css",
+    "dessert-memory.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "dessert-memory"
+  }
+}
