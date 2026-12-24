@@ -1,0 +1,47 @@
+{
+  "component": "dessert-labels",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "type": "text",
+      "label": "Dessert name",
+      "value": "Berry tart",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "value",
+      "tag": "input",
+      "type": "number",
+      "label": "Token value",
+      "value": "4",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "20",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add label",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
