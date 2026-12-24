@@ -1,0 +1,18 @@
+{
+  "slug": "photo-club-roster",
+  "title": "Photo Club Roster",
+  "category": "School",
+  "description": "Register fictional club members for photography roles, with distinct role assignment and removable entries.",
+  "package": "@brajesh31-dev/cold-sato-san-photo-club-roster",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "photo-club-roster.css",
+  "script": "photo-club-roster.js",
+  "art": "assets/photo-club-roster.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
