@@ -1,0 +1,18 @@
+{
+  "slug": "study-session-planner",
+  "title": "Study Session Planner",
+  "category": "School",
+  "description": "Build an imaginary study session plan with assigned study task cards and a daily time budget. No health advice.",
+  "package": "@brajesh31-dev/cold-sato-san-study-session-planner",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "study-session-planner.css",
+  "script": "study-session-planner.js",
+  "art": "assets/study-session-planner.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
