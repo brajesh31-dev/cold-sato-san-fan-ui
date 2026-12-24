@@ -1,0 +1,21 @@
+{
+  "component": "menu-filter",
+  "title": "Menu Filter",
+  "description": "Filter to Pastry and search for tart. Exactly one fictional menu item matches.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#cat",
+      "value": "Pastry"
+    },
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "tart"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 ITEMS"
+  }
+}
