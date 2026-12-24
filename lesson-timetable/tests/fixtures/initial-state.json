@@ -1,0 +1,26 @@
+{
+  "summary": "0 SESSIONS",
+  "status": "",
+  "controls": {
+    "subject": {
+      "value": "Photo club",
+      "checked": null,
+      "disabled": false
+    },
+    "start": {
+      "value": "15:00",
+      "checked": null,
+      "disabled": false
+    },
+    "end": {
+      "value": "15:30",
+      "checked": null,
+      "disabled": false
+    },
+    "add": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
