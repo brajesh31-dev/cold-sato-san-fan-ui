@@ -1,0 +1,47 @@
+{
+  "component": "photo-border",
+  "controls": [
+    {
+      "id": "color",
+      "tag": "input",
+      "type": "color",
+      "label": "Mat color",
+      "value": "#e6b5c2",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "width",
+      "tag": "input",
+      "type": "range",
+      "label": "Border width",
+      "value": "8",
+      "checked": null,
+      "disabled": false,
+      "min": "3",
+      "max": "25",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "radius",
+      "tag": "input",
+      "type": "range",
+      "label": "Corner radius",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": "0",
+      "max": "40",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
