@@ -1,0 +1,24 @@
+{
+  "component": "table-settings",
+  "title": "Table Settings",
+  "description": "Arrange two different decorative place settings into separate empty positions.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Place 1 empty\"]"
+    },
+    {
+      "kind": "value",
+      "selector": "#setting",
+      "value": "2"
+    },
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Place 3 empty\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/4 SET"
+  }
+}
