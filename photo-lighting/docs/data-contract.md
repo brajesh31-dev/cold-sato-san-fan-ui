@@ -17,3 +17,16 @@ Initial summary: **100% BRIGHT · 0% WARM**. The source uses ephemeral local pag
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `125% BRIGHT · 30% WARM`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## State transitions and invariants
+
+Numeric brightness and warmth sliders translate to CSS brightness(percent) sepia(percent). Reset sets 100 and zero, never changes asset.
+
+| Observable baseline | Expected |
+| --- | --- |
+| Initial summary | 100% BRIGHT · 0% WARM |
+| Example assertion target | #summary |
+| Example expected text | 125% BRIGHT · 30% WARM |
+| Export boundary | No export; original illustration remains byte-identical. |
+
+Private in-page state is not an exported API. Treat selectors and displayed summary as observable integration points. A changed default, label or option needs coordinated updates to actual UI, DOM contract, typed selector definitions, fixture and independent behavioral tests. Never revise expected state just to hide a regression.
