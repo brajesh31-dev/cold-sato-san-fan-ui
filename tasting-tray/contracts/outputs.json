@@ -1,0 +1,30 @@
+{
+  "component": "tasting-tray",
+  "outputs": [
+    {
+      "id": "summary",
+      "tag": "span",
+      "role": null
+    },
+    {
+      "id": "desserts",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "tray",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "total",
+      "tag": "div",
+      "role": null
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "role": "status"
+    }
+  ]
+}
