@@ -1,0 +1,18 @@
+{
+  "slug": "tasting-tray",
+  "title": "Tasting Tray",
+  "category": "Cafe",
+  "description": "Compose a café photo tasting tray of three distinct illustrated desserts using fictional token prices and a fixed twelve-token budget. Place, replace, clear and undo tray selections.",
+  "package": "@brajesh31-dev/cold-sato-san-tasting-tray",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "tasting-tray.css",
+  "script": "tasting-tray.js",
+  "art": "assets/tasting-tray.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
