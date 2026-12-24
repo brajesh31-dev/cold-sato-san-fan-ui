@@ -9,11 +9,19 @@
     "pastry-box-count.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
     "directory": "pastry-box-count"
-  }
+  },
+  "private": true
 }
