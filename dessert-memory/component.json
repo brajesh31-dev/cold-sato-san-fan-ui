@@ -1,0 +1,18 @@
+{
+  "slug": "dessert-memory",
+  "title": "Dessert Memory",
+  "category": "Studio",
+  "description": "Match four original dessert-themed card pairs with keyboard access, attempt counting and restart.",
+  "package": "@brajesh31-dev/cold-sato-san-dessert-memory",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "dessert-memory.css",
+  "script": "dessert-memory.js",
+  "art": "assets/dessert-memory.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
