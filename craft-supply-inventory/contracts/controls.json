@@ -1,0 +1,60 @@
+{
+  "component": "craft-supply-inventory",
+  "controls": [
+    {
+      "id": "item",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Material",
+      "value": "Paper",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Paper",
+          "label": "Paper"
+        },
+        {
+          "value": "Ribbon",
+          "label": "Ribbon"
+        },
+        {
+          "value": "Photo sleeves",
+          "label": "Photo sleeves"
+        }
+      ]
+    },
+    {
+      "id": "reserve",
+      "tag": "button",
+      "type": "submit",
+      "label": "Reserve one",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "return",
+      "tag": "button",
+      "type": "submit",
+      "label": "Return one",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
