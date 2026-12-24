@@ -1,0 +1,21 @@
+{
+  "summary": "6 FLOWER FLAGS",
+  "status": "",
+  "controls": {
+    "count": {
+      "value": "6",
+      "checked": null,
+      "disabled": false
+    },
+    "color": {
+      "value": "#e0a4b6",
+      "checked": null,
+      "disabled": false
+    },
+    "motif": {
+      "value": "Flower",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
