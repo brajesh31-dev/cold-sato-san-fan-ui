@@ -1,0 +1,21 @@
+{
+  "component": "flower-bunting",
+  "title": "Flower Bunting",
+  "description": "Preview eight decorative triangle flags instead of the starting six flowers.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "8"
+    },
+    {
+      "kind": "value",
+      "selector": "#motif",
+      "value": "Triangle"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "8 TRIANGLE FLAGS"
+  }
+}
