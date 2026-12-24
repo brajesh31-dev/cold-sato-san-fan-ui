@@ -1,0 +1,60 @@
+{
+  "component": "cookie-shape-print",
+  "controls": [
+    {
+      "id": "shape",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Shape",
+      "value": "Circle",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Circle",
+          "label": "Circle"
+        },
+        {
+          "value": "Star",
+          "label": "Star"
+        },
+        {
+          "value": "Heart",
+          "label": "Heart"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "tag": "input",
+      "type": "color",
+      "label": "Color",
+      "value": "#cf995f",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "count",
+      "tag": "input",
+      "type": "range",
+      "label": "Count",
+      "value": "4",
+      "checked": null,
+      "disabled": false,
+      "min": "1",
+      "max": "6",
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
