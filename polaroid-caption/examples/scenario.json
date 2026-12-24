@@ -1,0 +1,21 @@
+{
+  "component": "polaroid-caption",
+  "title": "Polaroid Caption",
+  "description": "Edit the sample caption and align the print to the right.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#caption",
+      "value": "Sweet afternoon"
+    },
+    {
+      "kind": "value",
+      "selector": "#align",
+      "value": "right"
+    }
+  ],
+  "expected": {
+    "selector": "#caption-out",
+    "text": "Sweet afternoon"
+  }
+}
