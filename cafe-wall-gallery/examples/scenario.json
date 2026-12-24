@@ -1,0 +1,24 @@
+{
+  "component": "cafe-wall-gallery",
+  "title": "Cafe Wall Gallery",
+  "description": "Apply a pink mat and swap the selected frame to the next position. The original first print moves to the second slot.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#mat",
+      "value": "pink"
+    },
+    {
+      "kind": "click",
+      "selector": "#apply"
+    },
+    {
+      "kind": "click",
+      "selector": "#swap"
+    }
+  ],
+  "expected": {
+    "selector": "#wall .wallprint:nth-child(2)",
+    "text": "Print 1"
+  }
+}
