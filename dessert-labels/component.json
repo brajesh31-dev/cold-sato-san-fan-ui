@@ -1,0 +1,18 @@
+{
+  "slug": "dessert-labels",
+  "title": "Dessert Labels",
+  "category": "Cafe",
+  "description": "Preview a set of printable fictional dessert-name cards and their token labels.",
+  "package": "@brajesh31-dev/cold-sato-san-dessert-labels",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "dessert-labels.css",
+  "script": "dessert-labels.js",
+  "art": "assets/dessert-labels.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
