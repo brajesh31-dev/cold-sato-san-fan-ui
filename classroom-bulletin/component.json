@@ -1,0 +1,18 @@
+{
+  "slug": "classroom-bulletin",
+  "title": "Classroom Bulletin",
+  "category": "School",
+  "description": "Preview a local classroom announcement with title, message and date; no sending or posting.",
+  "package": "@brajesh31-dev/cold-sato-san-classroom-bulletin",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "classroom-bulletin.css",
+  "script": "classroom-bulletin.js",
+  "art": "assets/classroom-bulletin.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
