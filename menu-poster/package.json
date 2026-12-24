@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/cold-sato-san-menu-poster",
   "version": "0.1.0",
-  "description": "Compose an original sample caf\u00e9 menu poster with headline, subtitle, theme and layout. No real menu or submission.",
+  "description": "Compose an original sample café menu poster with headline, subtitle, theme and layout. No real menu or submission.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -9,11 +9,19 @@
     "menu-poster.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
     "directory": "menu-poster"
-  }
+  },
+  "private": true
 }
