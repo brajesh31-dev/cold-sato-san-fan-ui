@@ -1,0 +1,17 @@
+# Photo Club Roster: accessibility review
+
+Use Tab to reach native form controls, Enter or Space for buttons and standard arrow keys for selections, color and range controls. Keyboard operation is exercised in [the browser scenario](../tests/interaction.cjs) where relevant. Test again at 930, 390 and 320 CSS pixels, including reduced motion.
+
+## Actual control inventory
+
+- `#member` (select, Member); options: Koharu, Sota, Hana, Riku
+- `#role` (select, Role); options: Print editor, Caption writer, Album curator, Prop arranger
+- `#assign` (button, Assign role)
+
+## Feedback to verify
+
+- `#summary` (span)
+- `#roster` (div)
+- `#status` (p, role=status)
+
+In the sample, `#summary` must expose 2 ASSIGNED. Verify that focus remains visible, the panel has no horizontal overflow, and status updates are understandable without the decorative fan artwork. This is a manual-review guide, not a claim of WCAG certification. Report an accessibility defect in the repository's accessibility issue form.
