@@ -1,0 +1,91 @@
+{
+  "component": "cafe-wall-gallery",
+  "controls": [
+    {
+      "id": "frame",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Frame",
+      "value": "0",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "0",
+          "label": "1"
+        },
+        {
+          "value": "1",
+          "label": "2"
+        },
+        {
+          "value": "2",
+          "label": "3"
+        },
+        {
+          "value": "3",
+          "label": "4"
+        }
+      ]
+    },
+    {
+      "id": "mat",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Mat",
+      "value": "blue",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "blue",
+          "label": "Blue"
+        },
+        {
+          "value": "pink",
+          "label": "Pink"
+        },
+        {
+          "value": "cream",
+          "label": "Cream"
+        }
+      ]
+    },
+    {
+      "id": "apply",
+      "tag": "button",
+      "type": "submit",
+      "label": "Apply mat",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "swap",
+      "tag": "button",
+      "type": "submit",
+      "label": "Swap with next",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
