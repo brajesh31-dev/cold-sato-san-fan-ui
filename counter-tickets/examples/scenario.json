@@ -1,0 +1,28 @@
+{
+  "component": "counter-tickets",
+  "title": "Counter Tickets",
+  "description": "Create Tea and Cake tickets, mark Tea ready, leaving Cake in the queue. Undo restores Tea.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "value",
+      "selector": "#item",
+      "value": "Cake"
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "click",
+      "selector": "#done"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 WAITING"
+  }
+}
