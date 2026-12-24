@@ -1,0 +1,18 @@
+{
+  "slug": "counter-tickets",
+  "title": "Counter Tickets",
+  "category": "Cafe",
+  "description": "Create fictional café counter tickets, mark the next ticket ready and undo completion.",
+  "package": "@brajesh31-dev/cold-sato-san-counter-tickets",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "counter-tickets.css",
+  "script": "counter-tickets.js",
+  "art": "assets/counter-tickets.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
