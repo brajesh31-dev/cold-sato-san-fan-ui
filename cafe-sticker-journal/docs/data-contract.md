@@ -20,3 +20,16 @@ Initial summary: **0/0 NOTES**. The source uses ephemeral local page state. Do n
 - `#status` (p, role=status)
 
 The executable example expects `#summary` to become `0/1 NOTES`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
+
+## State transitions and invariants
+
+Array date/caption/sticker; date and trimmed caption required. Save appends then clears caption. Search lowercases substring; removal by object identity; export all entries.
+
+| Observable baseline | Expected |
+| --- | --- |
+| Initial summary | 0/0 NOTES |
+| Example assertion target | #summary |
+| Example expected text | 0/1 NOTES |
+| Export boundary | cafe-sticker-journal.json contains date,caption,sticker records. |
+
+Private in-page state is not an exported API. Treat selectors and displayed summary as observable integration points. A changed default, label or option needs coordinated updates to actual UI, DOM contract, typed selector definitions, fixture and independent behavioral tests. Never revise expected state just to hide a regression.
