@@ -1,0 +1,16 @@
+{
+  "summary": "NOTICE READY",
+  "status": "",
+  "controls": {
+    "title": {
+      "value": "Photography club",
+      "checked": null,
+      "disabled": false
+    },
+    "message": {
+      "value": "Bring a favorite photo.",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
