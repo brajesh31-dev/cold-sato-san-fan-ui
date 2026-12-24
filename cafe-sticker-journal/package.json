@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-cafe-sticker-journal",
+  "version": "0.1.0",
+  "description": "Create fictional caf\u00e9 photo notes with date, sticker motif and caption, search saved entries and download the local archive.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "cafe-sticker-journal.css",
+    "cafe-sticker-journal.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "cafe-sticker-journal"
+  }
+}
