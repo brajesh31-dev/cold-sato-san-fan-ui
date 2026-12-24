@@ -1,0 +1,16 @@
+{
+  "component": "pastry-box-count",
+  "title": "Pastry Box Count",
+  "description": "Choose 12 imaginary dessert photo tokens while capacity is six; two complete boxes have zero spare spaces.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#count",
+      "value": "12"
+    }
+  ],
+  "expected": {
+    "selector": "#spaces",
+    "text": "0 spare spaces"
+  }
+}
