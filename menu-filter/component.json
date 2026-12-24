@@ -1,0 +1,18 @@
+{
+  "slug": "menu-filter",
+  "title": "Menu Filter",
+  "category": "Cafe",
+  "description": "Filter a fictional café menu by item category and name, with a visible match count. No dietary guidance.",
+  "package": "@brajesh31-dev/cold-sato-san-menu-filter",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "menu-filter.css",
+  "script": "menu-filter.js",
+  "art": "assets/menu-filter.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
