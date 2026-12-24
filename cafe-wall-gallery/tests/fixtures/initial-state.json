@@ -1,0 +1,26 @@
+{
+  "summary": "4 FRAMES",
+  "status": "",
+  "controls": {
+    "frame": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    },
+    "mat": {
+      "value": "blue",
+      "checked": null,
+      "disabled": false
+    },
+    "apply": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "swap": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
