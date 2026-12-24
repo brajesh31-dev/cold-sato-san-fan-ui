@@ -1,0 +1,74 @@
+{
+  "component": "counter-tickets",
+  "controls": [
+    {
+      "id": "item",
+      "tag": "select",
+      "type": "select-one",
+      "label": "Sample item",
+      "value": "Tea",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": [
+        {
+          "value": "Tea",
+          "label": "Tea"
+        },
+        {
+          "value": "Cake",
+          "label": "Cake"
+        },
+        {
+          "value": "Cookie",
+          "label": "Cookie"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Add ticket",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "done",
+      "tag": "button",
+      "type": "submit",
+      "label": "Ready first",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "type": "submit",
+      "label": "Undo completion",
+      "value": "",
+      "checked": null,
+      "disabled": true,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
