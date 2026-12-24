@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/cold-sato-san-flower-bunting",
+  "version": "0.1.0",
+  "description": "Design decorative paper bunting with alternating flower and pennant motifs for a caf\u00e9 photo backdrop.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "flower-bunting.css",
+    "flower-bunting.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
+    "directory": "flower-bunting"
+  }
+}
