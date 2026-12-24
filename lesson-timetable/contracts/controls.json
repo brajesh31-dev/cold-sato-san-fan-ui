@@ -1,0 +1,61 @@
+{
+  "component": "lesson-timetable",
+  "controls": [
+    {
+      "id": "subject",
+      "tag": "input",
+      "type": "text",
+      "label": "Subject",
+      "value": "Photo club",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "start",
+      "tag": "input",
+      "type": "time",
+      "label": "Start",
+      "value": "15:00",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "end",
+      "tag": "input",
+      "type": "time",
+      "label": "End",
+      "value": "15:30",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "type": "submit",
+      "label": "Schedule session",
+      "value": "",
+      "checked": null,
+      "disabled": false,
+      "min": null,
+      "max": null,
+      "step": null,
+      "placeholder": null,
+      "options": null
+    }
+  ]
+}
