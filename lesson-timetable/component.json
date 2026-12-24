@@ -1,0 +1,18 @@
+{
+  "slug": "lesson-timetable",
+  "title": "Lesson Timetable",
+  "category": "School",
+  "description": "Schedule fictional study and club sessions with start/end times and overlap detection.",
+  "package": "@brajesh31-dev/cold-sato-san-lesson-timetable",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "lesson-timetable.css",
+  "script": "lesson-timetable.js",
+  "art": "assets/lesson-timetable.webp",
+  "controls": "contracts/controls.json",
+  "types": "types/component.d.ts",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "browserTest": "tests/interaction.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
