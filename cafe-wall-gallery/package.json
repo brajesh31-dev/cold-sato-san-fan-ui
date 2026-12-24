@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/cold-sato-san-cafe-wall-gallery",
   "version": "0.1.0",
-  "description": "Arrange original caf\u00e9 illustration frames into a local wall layout, changing each frame position and palette.",
+  "description": "Arrange original café illustration frames into a local wall layout, changing each frame position and palette.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -9,11 +9,19 @@
     "cafe-wall-gallery.js",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "component.json",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/cold-sato-san-fan-ui.git",
     "directory": "cafe-wall-gallery"
-  }
+  },
+  "private": true
 }
