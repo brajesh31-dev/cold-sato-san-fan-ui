@@ -1,0 +1,15 @@
+{
+  "component": "craft-supply-inventory",
+  "title": "Craft Supply Inventory",
+  "description": "Reserve one unit of sample paper from finite stock; Return restores it.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#reserve"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "14 AVAILABLE"
+  }
+}
