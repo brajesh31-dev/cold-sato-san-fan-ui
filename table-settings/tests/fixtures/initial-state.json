@@ -1,0 +1,16 @@
+{
+  "summary": "0/4 SET",
+  "status": "",
+  "controls": {
+    "setting": {
+      "value": "1",
+      "checked": null,
+      "disabled": false
+    },
+    "reset": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
