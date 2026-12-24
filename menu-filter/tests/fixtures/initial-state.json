@@ -1,0 +1,16 @@
+{
+  "summary": "5 ITEMS",
+  "status": "",
+  "controls": {
+    "search": {
+      "value": "",
+      "checked": null,
+      "disabled": false
+    },
+    "cat": {
+      "value": "All",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
