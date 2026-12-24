@@ -1,0 +1,29 @@
+{
+  "component": "photo-club-roster",
+  "title": "Photo Club Roster",
+  "description": "Assign Koharu as print editor and Sota as caption writer, keeping roles distinct.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#assign"
+    },
+    {
+      "kind": "value",
+      "selector": "#member",
+      "value": "Sota"
+    },
+    {
+      "kind": "value",
+      "selector": "#role",
+      "value": "Caption writer"
+    },
+    {
+      "kind": "click",
+      "selector": "#assign"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 ASSIGNED"
+  }
+}
