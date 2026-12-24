@@ -1,0 +1,21 @@
+{
+  "component": "menu-poster",
+  "title": "Menu Poster",
+  "description": "Change the local sample poster title and switch the theme to pink.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#title",
+      "value": "Berry Afternoon"
+    },
+    {
+      "kind": "value",
+      "selector": "#theme",
+      "value": "Pink"
+    }
+  ],
+  "expected": {
+    "selector": "#title-out",
+    "text": "Berry Afternoon"
+  }
+}
