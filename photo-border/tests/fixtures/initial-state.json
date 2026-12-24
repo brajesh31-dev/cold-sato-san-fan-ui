@@ -1,0 +1,21 @@
+{
+  "summary": "8PX MAT · 0PX CORNER",
+  "status": "",
+  "controls": {
+    "color": {
+      "value": "#e6b5c2",
+      "checked": null,
+      "disabled": false
+    },
+    "width": {
+      "value": "8",
+      "checked": null,
+      "disabled": false
+    },
+    "radius": {
+      "value": "0",
+      "checked": null,
+      "disabled": false
+    }
+  }
+}
