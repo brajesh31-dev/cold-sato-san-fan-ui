@@ -1,0 +1,19 @@
+{
+  "component": "dessert-memory",
+  "title": "Dessert Memory",
+  "description": "Reveal the fixed first matching dessert pair; one move and one pair are counted.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Card 1\"]"
+    },
+    {
+      "kind": "click",
+      "selector": "[aria-label=\"Card 6\"]"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/4 PAIRS · 1 MOVES"
+  }
+}
