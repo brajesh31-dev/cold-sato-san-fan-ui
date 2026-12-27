@@ -13,11 +13,7 @@ npm pack ./cafe-wall-gallery --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-cold-sato-san-cafe-wall-gallery-0.1.0.tgz
 ```
 
-For the code-only GitHub Packages edition, see [installation](../../docs/INSTALLATION.md). Once published, authenticate and run:
-
-```sh
-npm install @brajesh31-dev/cold-sato-san-cafe-wall-gallery@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+For the held source-only chapter and historical artifacts, see [installation](../../docs/INSTALLATION.md). No new code-only command.
 
 The HTML, CSS and JS are sibling files. Keep their relative paths and asset directory intact; do not import the script as a framework package. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
 
@@ -27,4 +23,4 @@ Serve the repository root with a local HTTP server and visit http://127.0.0.1:80
 
 A programmatic value assignment does not itself fire native form events; the tested harness dispatches bubbling input and change and invokes actual buttons. Keep component-specific options and asset paths intact. The full behavioral scenario checks additional transitions independently.
 
-After local archive installation, use node_modules/@brajesh31-dev/cold-sato-san-cafe-wall-gallery/index.html, keeping its CSS, JavaScript and asset siblings. Serve the containing package folder to run its HTTP-backed examples. The optional code-only registry edition uses neutral artwork; substitute only appropriately licensed visuals.
+After installation of an existing illustrated local source archive (not the new code-only edition), use node_modules/@brajesh31-dev/cold-sato-san-cafe-wall-gallery/index.html, keeping its CSS, JavaScript and asset siblings. Serve the containing package folder to run its HTTP-backed examples. Cafe Wall Gallery is held source-only for this new edition because its exact CSS references the existing WebP illustration asset. No new registry installation is offered for this chapter; the historical v0.1.0 artifacts, illustrated source and Pages retain the existing rights notices.
