@@ -18,6 +18,10 @@ Initial summary: **6 PRINTS · 2 COLUMNS**. The source uses ephemeral local page
 
 The executable example expects `#summary` to become `7 PRINTS · 3 COLUMNS`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Only count is explicitly validated (integer1–9), with blank becoming zero invalid; invalid clears print children and marks INVALID, leaving prior CSS grid settings intact. Native column/gap selectors provide the normal bounds. Each item reuses the same source background with positions cycling 0%,50%,100% center; these are numbered preview tiles, not distinct imported photographs or physical print sheets. CSS includes the artwork URL; no raster delivery or printing, source-gallery-only.
+
 ## State transitions and invariants
 
 Count integer 1–9 makes numbered cards; columns select sets repeat(c,minmax(0,1fr)), gap sets px. Invalid count empties preview.
