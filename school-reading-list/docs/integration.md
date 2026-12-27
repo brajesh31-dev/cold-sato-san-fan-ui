@@ -13,9 +13,9 @@ npm pack ./school-reading-list --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-cold-sato-san-school-reading-list-0.1.0.tgz
 ```
 
-The historical v0.1.0 illustrated source and registry records remain unchanged. The separately proposed v0.1.1 code-only artifact, pending individual eligibility and verification, contains exact original JS/CSS, vetted existing type-only declarations and necessary metadata/license/notices. It excludes host HTML, artwork (raster or neutral SVG), source examples and presentation files. Supply compatible same-origin host markup and independently authorized decoration; component browser script `.` or `./script.js`, stylesheet `./style.css`, type-only selector declarations `./types`; umbrella counterparts `./school-reading-list`, `./school-reading-list/style.css`, `./school-reading-list/types` are proposed verified artifact boundaries, not a class or mount API. No public npm submission or new publication is asserted.
+The historical v0.1.0 illustrated source and registry records remain unchanged. The verified v0.1.1 GitHub code-only artifact contains exact original JS/CSS, vetted existing type-only declarations and necessary metadata/license/notices. It excludes host HTML, artwork (raster or neutral SVG), source examples and presentation files. Supply compatible same-origin host markup and independently authorized decoration; component browser script `.` or `./script.js`, stylesheet `./style.css`, type-only selector declarations `./types`; umbrella counterparts `./school-reading-list`, `./school-reading-list/style.css`, `./school-reading-list/types` are verified artifact boundaries, not a class or mount API. The GitHub package v0.1.1 and named preview release are verified; public npm submission remains deferred.
 
-Only after exact eligible v0.1.1 artifact is visibly published and registry access is available:
+With appropriate GitHub Packages registry authentication, install the verified v0.1.1 artifact:
 
 ```sh
 npm install @brajesh31-dev/cold-sato-san-school-reading-list@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
@@ -29,4 +29,4 @@ Serve the repository root with a local HTTP server and visit http://127.0.0.1:80
 
 A programmatic value assignment does not itself fire native form events; the tested harness dispatches bubbling input and change and invokes actual buttons. Keep component-specific options and asset paths intact. The full behavioral scenario checks additional transitions independently.
 
-After local archive installation, use node_modules/@brajesh31-dev/cold-sato-san-school-reading-list/index.html, keeping its CSS, JavaScript and asset siblings. Serve the containing package folder to run its HTTP-backed examples. These instructions refer to the historical illustrated local archive. The exact code-only candidate contains no index.html, artwork, neutral SVG or source examples; serve the browser script/CSS in compatible independently authorized host markup.
+After local archive installation, use node_modules/@brajesh31-dev/cold-sato-san-school-reading-list/index.html, keeping its CSS, JavaScript and asset siblings. Serve the containing package folder to run its HTTP-backed examples. These instructions refer to the historical illustrated local archive. The verified code-only edition contains no index.html, artwork, neutral SVG or source examples; serve the browser script/CSS in compatible independently authorized host markup.
