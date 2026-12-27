@@ -21,6 +21,10 @@ Initial summary: **PRINT READY**. The source uses ephemeral local page state. Do
 
 The executable example expects `#caption-out` to become `Sweet afternoon`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Preview mirrors native title/date raw text values and sets textAlign. Readiness trims only caption for presence and checks nonempty native date; time zone is not converted and visual date follows the native field ISO value. PRINT READY means presence only, not printer readiness, validated event or actual output. Exact original CSS references the local source illustration, holding the component from proposed v0.1.1; no image export.
+
 ## State transitions and invariants
 
 Caption, ISO date and alignment copied into preview. TextContent renders string, not markup. PRINT READY requires trimmed caption and nonempty date.
