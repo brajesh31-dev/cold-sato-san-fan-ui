@@ -23,6 +23,8 @@ The executable example expects `#summary` to become `2 SESSIONS`. The [typed sel
 
 Array subject/start/end. Trim subject; require times and start<end. Overlap when proposed start<existing end AND proposed end>existing start; order by start.
 
+Touching endpoints are allowed: 09:00–10:00 and 10:00–11:00 do not overlap. Equal or reversed times are rejected, so no overnight sessions. Successful add preserves inputs and does not clear a previous invalid/overlap message; the rows and count indicate the actual result.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 0 SESSIONS |
