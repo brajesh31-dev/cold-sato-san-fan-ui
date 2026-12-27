@@ -1,0 +1,985 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "6c57bc23473e70d7aee22788b10c440f169a8a8e",
+  "repo": "brajesh31-dev/cold-sato-san-fan-ui",
+  "version": "0.1.1",
+  "licenseSha256": "eba8c1d2cb5e7df36b162b920d9e07da4b681b90373148ed194bb0198e4dae1a",
+  "umbrellaBaseName": "cold-sato-san-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "tasting-tray",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/tasting-tray.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "tasting-tray/tasting-tray.js": "a3bbc8567518adfd1cb3dd6faa89409d87c61c5e0963b0e64e86c1fa2dcf6a29",
+        "tasting-tray/tasting-tray.css": "fa7460ff8ba8e948b725c754f74ae9751b981cc4127012b69450460dc6765f0b",
+        "tasting-tray/types/component.d.ts": "6795f3e1335c86ef186f3f3aecdca615ea3c446accfa951d64d5f231ccfcdb83"
+      }
+    },
+    {
+      "slug": "pastry-crop-frame",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/pastry-crop-frame.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "pastry-crop-frame/pastry-crop-frame.js": "a516d1882d95a440a049b310b4a16da65f3fb82532b09b381cf1109ad77e6cac",
+        "pastry-crop-frame/pastry-crop-frame.css": "8205eac89f02d1505cd0e0beb8996f97d87c9814787b3105333e6df021d7a7be",
+        "pastry-crop-frame/types/component.d.ts": "421cf780d7f5d26d3ade27e49b56f1736408ea55a21f919510615f75dd9f3ac6"
+      }
+    },
+    {
+      "slug": "photo-lighting",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/photo-lighting.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "photo-lighting/photo-lighting.js": "e6ca46bfc853e12a56bc04166cc6915dcd073c2ef837c7c4702331396e0054e6",
+        "photo-lighting/photo-lighting.css": "74735e7c8b3553d29cddfc56b8e625663ecd9a5a2c0735dc6fe67bfbdbc5886e",
+        "photo-lighting/types/component.d.ts": "bc96ab11b9552850643a9fc911fe78db332006a273e1d3530d85521cb579d371"
+      }
+    },
+    {
+      "slug": "polaroid-caption",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/polaroid-caption.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "polaroid-caption/polaroid-caption.js": "17c95710deb64a14fd98e4f6d8e4ee33aa6f00788efb03aa1f7923850354c9ea",
+        "polaroid-caption/polaroid-caption.css": "9c335d984318f033ad5bfe7641f6378fcbd273b944490ca48082a02b171562d8",
+        "polaroid-caption/types/component.d.ts": "d46bc66e79b76dcd3146a8426e6df550c2fdf13721b4fc18001066d94e026be5"
+      }
+    },
+    {
+      "slug": "photo-border",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/photo-border.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "photo-border/photo-border.js": "e809025da9161274ff486576360f70858a0d05fac9ba69609f22d7b92a354a8e",
+        "photo-border/photo-border.css": "72a192f32843b4096a57eba67529134c44586f69dd8eaedc12f1697490c0c369",
+        "photo-border/types/component.d.ts": "8d8caab8d129440c9ca6045acbf4dae3dea6c660a32274a8e2f070f5a29b99c2"
+      }
+    },
+    {
+      "slug": "print-sheet-layout",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/print-sheet-layout.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "print-sheet-layout/print-sheet-layout.js": "5d31959eb1e0c0c5a3cab9115506ea82eec1340b1f5eff9599f200ab66d8b7a6",
+        "print-sheet-layout/print-sheet-layout.css": "aea3fa333bcd9ae33f117a9654fd0b4396dbb2a0dc8483dc4ba9a77ba9417bfa",
+        "print-sheet-layout/types/component.d.ts": "05ae785b4d76d483ff0c97029a5f94066ff344821d03b566ad5755337fb8a3b4"
+      }
+    },
+    {
+      "slug": "cafe-wall-gallery",
+      "reasons": [
+        "CSS references excluded fan-inspired artwork assets/cafe-wall-gallery.webp. Entire original component and its type contract stay source-only, not rewritten."
+      ],
+      "sourceFiles": {
+        "cafe-wall-gallery/cafe-wall-gallery.js": "c343a2d08fe701d3332e18a561327f2166c49b834f935700ccdeb20a6d18ec83",
+        "cafe-wall-gallery/cafe-wall-gallery.css": "abe2e2c31f2a7379a3b9d334ff5ecede1158b548a224a626b01b14ca517df859",
+        "cafe-wall-gallery/types/component.d.ts": "62b43ec8fd7c778d64127ab3c4aec2e3a939002d4ea884662dd9bf27b1e35fe6"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "menu-filter",
+      "baseName": "cold-sato-san-menu-filter",
+      "description": "Filter a fictional café menu by item category and name, with a visible match count. No dietary guidance.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "menu",
+          "element": "div"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "cat",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Pastry"
+            },
+            {
+              "value": "Drink"
+            },
+            {
+              "value": "Cookie"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "menu-filter/menu-filter.js": "2ba874db308f4569ec016adb660e88bee804429abbbe5b2da18a2c4f37165a57",
+        "menu-filter/menu-filter.css": "8e6cfaa1aeb794babe68a0b1c2248062ceb1317198cdb30d5987ba1e343f7b9b",
+        "menu-filter/types/component.d.ts": "269c9a8cd7e49f525e7c943347efac41772d668592d1ef69c73a65454a0722d2"
+      }
+    },
+    {
+      "slug": "counter-tickets",
+      "baseName": "cold-sato-san-counter-tickets",
+      "description": "Create fictional café counter tickets, mark the next ticket ready and undo completion.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tickets",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Cake"
+            },
+            {
+              "value": "Cookie"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "done",
+          "element": "button"
+        },
+        {
+          "id": "undo",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "counter-tickets/counter-tickets.js": "82be0a5bc53408d180a3462e7827fe5323928b7c82ef97f2bf825a4b28a409c3",
+        "counter-tickets/counter-tickets.css": "2c335814e50a6986ddab8546316e6262ec50b440a2170111bcbbb6458b85daba",
+        "counter-tickets/types/component.d.ts": "3c81a3f4991469a6564443508daf0a6832057eeffd146659e54157c87915cbfd"
+      }
+    },
+    {
+      "slug": "table-settings",
+      "baseName": "cold-sato-san-table-settings",
+      "description": "Arrange distinct decorative table-setting tokens in four imaginary table places.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "table",
+          "element": "div"
+        },
+        {
+          "id": "setting",
+          "element": "select",
+          "options": [
+            {
+              "value": "1"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "table-settings/table-settings.js": "75412a7298b3587f0de31cdfe2e95c782e4db9b9f14490aa63cd5027c7193b02",
+        "table-settings/table-settings.css": "ebc75e2299f9282433128ab6305acb6d45008792996df5a4e89c34def95d014a",
+        "table-settings/types/component.d.ts": "875cab03993349ef89f050a6d438ecece13ddef3d5737e8cf8ab4095e58a516e"
+      }
+    },
+    {
+      "slug": "dessert-labels",
+      "baseName": "cold-sato-san-dessert-labels",
+      "description": "Preview a set of printable fictional dessert-name cards and their token labels.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "labels",
+          "element": "div"
+        },
+        {
+          "id": "name",
+          "element": "input",
+          "value": "Berry tart",
+          "maxlength": "32"
+        },
+        {
+          "id": "value",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "1",
+          "max": "20"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "dessert-labels/dessert-labels.js": "e455cd2e768c1e8f5575d7987c65ebb11c18de8fd59261af82266a539232eb3e",
+        "dessert-labels/dessert-labels.css": "6d2ef4848c63c852b32e59b86fc6175e77b39d2b82cf518c063582a312361c35",
+        "dessert-labels/types/component.d.ts": "b5298742798c05a2594dc478778f57936b3bcf4f893b9af1c893ae280c20c1c2"
+      }
+    },
+    {
+      "slug": "pastry-box-count",
+      "baseName": "cold-sato-san-pastry-box-count",
+      "description": "Calculate imaginary paper packaging boxes for dessert photo tokens, including spare spaces. Not dietary advice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "spaces",
+          "element": "div"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "17",
+          "min": "0",
+          "max": "100"
+        },
+        {
+          "id": "cap",
+          "element": "input",
+          "type": "number",
+          "value": "6",
+          "min": "1",
+          "max": "12"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pastry-box-count/pastry-box-count.js": "3cae3c281b47367441d39c037e60f694148230f94d4fc1d03c603d332ccbe638",
+        "pastry-box-count/pastry-box-count.css": "6d2ef4848c63c852b32e59b86fc6175e77b39d2b82cf518c063582a312361c35",
+        "pastry-box-count/types/component.d.ts": "045e11e29a172608ba58f780070085fff5b435723016fd40f66c17fe7ae6cd17"
+      }
+    },
+    {
+      "slug": "cafe-token-receipt",
+      "baseName": "cold-sato-san-cafe-token-receipt",
+      "description": "Compose a sample café receipt with fictional token-valued menu items, editable quantities and downloadable JSON. No payments or real transactions.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "lines",
+          "element": "div"
+        },
+        {
+          "id": "total",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Tea"
+            },
+            {
+              "value": "Cookie"
+            },
+            {
+              "value": "Cake"
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cafe-token-receipt/cafe-token-receipt.js": "de113caf94b6a236136dda9efb2cff51a065d8f068631a5454193159d469f029",
+        "cafe-token-receipt/cafe-token-receipt.css": "8e6cfaa1aeb794babe68a0b1c2248062ceb1317198cdb30d5987ba1e343f7b9b",
+        "cafe-token-receipt/types/component.d.ts": "ac8b825161f34684cfcae83f14ed27f2bf076f6a7805f05cfb1fd1555fb7d192"
+      }
+    },
+    {
+      "slug": "photo-contact-sheet",
+      "baseName": "cold-sato-san-photo-contact-sheet",
+      "description": "Select fictional café photo proofs, mark favorites and export a contact-sheet selection.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "proofs",
+          "element": "div"
+        },
+        {
+          "id": "only",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "photo-contact-sheet/photo-contact-sheet.js": "3097e3b899b1b1d79c21a0ffca649ae907d35d1c7e00fa53b66bc2a473382b3c",
+        "photo-contact-sheet/photo-contact-sheet.css": "40a478fbcbce3c66641bda1068bf3a22b9ab53ae69b6d04f3fdde8921035c1dc",
+        "photo-contact-sheet/types/component.d.ts": "584287e5163154bf719fdbbc436dbe70a748b8582763ddf3adeac78c998f2cc6"
+      }
+    },
+    {
+      "slug": "school-reading-list",
+      "baseName": "cold-sato-san-school-reading-list",
+      "description": "Organize a sample school library reading list, toggle completion and filter unread or completed titles.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "books",
+          "element": "div"
+        },
+        {
+          "id": "filter",
+          "element": "select",
+          "options": [
+            {
+              "value": "All"
+            },
+            {
+              "value": "Read"
+            },
+            {
+              "value": "Unread"
+            }
+          ]
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "school-reading-list/school-reading-list.js": "137aec18e03af9e25e703327e98d934e02a135b3455fdbb7f9d7a5f5155aa62b",
+        "school-reading-list/school-reading-list.css": "8e6cfaa1aeb794babe68a0b1c2248062ceb1317198cdb30d5987ba1e343f7b9b",
+        "school-reading-list/types/component.d.ts": "c98af4179b479efc5d62a8a7c0742701f3e68fd6fc680c929346ee4618d52441"
+      }
+    },
+    {
+      "slug": "photo-club-roster",
+      "baseName": "cold-sato-san-photo-club-roster",
+      "description": "Register fictional club members for photography roles, with distinct role assignment and removable entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "roster",
+          "element": "div"
+        },
+        {
+          "id": "member",
+          "element": "select",
+          "options": [
+            {
+              "value": "Member A"
+            },
+            {
+              "value": "Member B"
+            },
+            {
+              "value": "Member C"
+            },
+            {
+              "value": "Member D"
+            }
+          ]
+        },
+        {
+          "id": "role",
+          "element": "select",
+          "options": [
+            {
+              "value": "Print editor"
+            },
+            {
+              "value": "Caption writer"
+            },
+            {
+              "value": "Album curator"
+            },
+            {
+              "value": "Prop arranger"
+            }
+          ]
+        },
+        {
+          "id": "assign",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "photo-club-roster/photo-club-roster.js": "70484a597dfe9f7113bd96f27105942052da5b29fc0b6b722a6666d91a12a1ed",
+        "photo-club-roster/photo-club-roster.css": "6d2ef4848c63c852b32e59b86fc6175e77b39d2b82cf518c063582a312361c35",
+        "photo-club-roster/types/component.d.ts": "4f88171dcc09552d4cd62105badcf42924ebe746ca568050a0bca9c48999864b"
+      }
+    },
+    {
+      "slug": "lesson-timetable",
+      "baseName": "cold-sato-san-lesson-timetable",
+      "description": "Schedule fictional study and club sessions with start/end times and overlap detection.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "schedule",
+          "element": "div"
+        },
+        {
+          "id": "subject",
+          "element": "input",
+          "value": "Photo club",
+          "maxlength": "32"
+        },
+        {
+          "id": "start",
+          "element": "input",
+          "type": "time",
+          "value": "15:00"
+        },
+        {
+          "id": "end",
+          "element": "input",
+          "type": "time",
+          "value": "15:30"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "lesson-timetable/lesson-timetable.js": "2c7e9358b36b0f9e450b96453d0dbe3ba24cf8dca60055da297dc0469b42f796",
+        "lesson-timetable/lesson-timetable.css": "6d2ef4848c63c852b32e59b86fc6175e77b39d2b82cf518c063582a312361c35",
+        "lesson-timetable/types/component.d.ts": "34d35f1b91027147aa98e1cd790dbcfff95e3cd044093c39d8260e2fcec3c632"
+      }
+    },
+    {
+      "slug": "craft-supply-inventory",
+      "baseName": "cold-sato-san-craft-supply-inventory",
+      "description": "Reserve and return sample classroom craft materials with fixed stock limits.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "stock",
+          "element": "div"
+        },
+        {
+          "id": "item",
+          "element": "select",
+          "options": [
+            {
+              "value": "Paper"
+            },
+            {
+              "value": "Ribbon"
+            },
+            {
+              "value": "Photo sleeves"
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "element": "button"
+        },
+        {
+          "id": "return",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "craft-supply-inventory/craft-supply-inventory.js": "6b0cbe57c1115d6043793189700828c70867e38671794230b831e5a5cbe19626",
+        "craft-supply-inventory/craft-supply-inventory.css": "8e6cfaa1aeb794babe68a0b1c2248062ceb1317198cdb30d5987ba1e343f7b9b",
+        "craft-supply-inventory/types/component.d.ts": "5decf9760de69389e589bfc6b359013628ca25b4b6da448f3520936a312ceaa4"
+      }
+    },
+    {
+      "slug": "classroom-bulletin",
+      "baseName": "cold-sato-san-classroom-bulletin",
+      "description": "Preview a local classroom announcement with title, message and date; no sending or posting.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notice",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "message-out",
+          "element": "p"
+        },
+        {
+          "id": "date-out",
+          "element": "small"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Photography club",
+          "maxlength": "35"
+        },
+        {
+          "id": "message",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "Bring a favorite photo."
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "classroom-bulletin/classroom-bulletin.js": "095dcb8355e943e2428575de0b5f03c3ec98bf53b0353389a329520ec783a73b",
+        "classroom-bulletin/classroom-bulletin.css": "c82362ceb8ccbfb436b04d07a15072988e432c9869308d8e9ec18dd662b8be8c",
+        "classroom-bulletin/types/component.d.ts": "07a8ca855d2c32fdaa9ba4774d973b785191f6df997c779c9acc4e4f2bb4ab07"
+      }
+    },
+    {
+      "slug": "study-session-planner",
+      "baseName": "cold-sato-san-study-session-planner",
+      "description": "Build an imaginary study session plan with assigned study task cards and a daily time budget. No health advice.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tasks",
+          "element": "div"
+        },
+        {
+          "id": "task",
+          "element": "input",
+          "value": "Read notes",
+          "maxlength": "30"
+        },
+        {
+          "id": "minutes",
+          "element": "input",
+          "type": "number",
+          "value": "20",
+          "min": "1",
+          "max": "120"
+        },
+        {
+          "id": "budget",
+          "element": "input",
+          "type": "number",
+          "value": "60",
+          "min": "1",
+          "max": "240"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "study-session-planner/study-session-planner.js": "32f7d61814705ad62959f2d982cdc17fed37d394cd096b2c4bb501974064e23e",
+        "study-session-planner/study-session-planner.css": "8e6cfaa1aeb794babe68a0b1c2248062ceb1317198cdb30d5987ba1e343f7b9b",
+        "study-session-planner/types/component.d.ts": "26540e504b40dde035fc4e0d1a789ca392bfcdefb24aec70f0a420dbb9c53485"
+      }
+    },
+    {
+      "slug": "cookie-shape-print",
+      "baseName": "cold-sato-san-cookie-shape-print",
+      "description": "Preview original decorative cookie shapes as a printable paper sticker design, choosing shape, color and number.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cookies",
+          "element": "svg",
+          "viewbox": "0 0 300 200",
+          "aria-label": "Decorative cookie print"
+        },
+        {
+          "id": "shape",
+          "element": "select",
+          "options": [
+            {
+              "value": "Circle"
+            },
+            {
+              "value": "Star"
+            },
+            {
+              "value": "Heart"
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#cf995f"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "1",
+          "max": "6"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cookie-shape-print/cookie-shape-print.js": "966131a36db48c21b9ae30b3e5f545fd10707318a4e94b3eae6c025c08feb85a",
+        "cookie-shape-print/cookie-shape-print.css": "6d2ef4848c63c852b32e59b86fc6175e77b39d2b82cf518c063582a312361c35",
+        "cookie-shape-print/types/component.d.ts": "3fb5b58164ea0509989437e10187600d11d1924de097b858d31da64ecaa67bb9"
+      }
+    },
+    {
+      "slug": "menu-poster",
+      "baseName": "cold-sato-san-menu-poster",
+      "description": "Compose an original sample café menu poster with headline, subtitle, theme and layout. No real menu or submission.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "poster",
+          "element": "div"
+        },
+        {
+          "id": "title-out",
+          "element": "h3"
+        },
+        {
+          "id": "sub-out",
+          "element": "p"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Sweet Afternoon",
+          "maxlength": "35"
+        },
+        {
+          "id": "sub",
+          "element": "input",
+          "value": "Tea and photo prints",
+          "maxlength": "45"
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "Blue"
+            },
+            {
+              "value": "Pink"
+            },
+            {
+              "value": "Caramel"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "menu-poster/menu-poster.js": "f8291bed107de4fdc39f5e54d136a9330c322da09af2cdaea5e21f4c3c3ad4eb",
+        "menu-poster/menu-poster.css": "1bac3c8212e8231c000f09e6335e7b0cb648761984416993b93e659c5c18f347",
+        "menu-poster/types/component.d.ts": "f1ff105196ea43bcaea9ca247e894dadab1e7a3c1d1f0f69950ea79dc22eb0b4"
+      }
+    },
+    {
+      "slug": "flower-bunting",
+      "baseName": "cold-sato-san-flower-bunting",
+      "description": "Design decorative paper bunting with alternating flower and pennant motifs for a café photo backdrop.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bunting",
+          "element": "svg",
+          "viewbox": "0 0 320 150",
+          "aria-label": "Original decorative bunting"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "range",
+          "value": "6",
+          "min": "3",
+          "max": "12"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#e0a4b6"
+        },
+        {
+          "id": "motif",
+          "element": "select",
+          "options": [
+            {
+              "value": "Flower"
+            },
+            {
+              "value": "Triangle"
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "flower-bunting/flower-bunting.js": "4f2b04b3df849df28079edda04079e09ccc8722ec1acf34d0e8e6e86510ad7da",
+        "flower-bunting/flower-bunting.css": "8e6cfaa1aeb794babe68a0b1c2248062ceb1317198cdb30d5987ba1e343f7b9b",
+        "flower-bunting/types/component.d.ts": "8bb9cde3f9aa4348fa111101f8e01b0aa5bbd79c85d289cdd1f37f1ed3bb0a93"
+      }
+    },
+    {
+      "slug": "dessert-memory",
+      "baseName": "cold-sato-san-dessert-memory",
+      "description": "Match four original dessert-themed card pairs with keyboard access, attempt counting and restart.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "cards",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "dessert-memory/dessert-memory.js": "5dea9293be344ef810424399d160911df2bd086564a28cad64e792afbdb27b81",
+        "dessert-memory/dessert-memory.css": "fc98f674be1c72e72735a72f4587430614b4f40cede499b6b7d836875ac379ff",
+        "dessert-memory/types/component.d.ts": "7e96a28931403fe97dd3aa625603d5fcfddc3747340aa40ba511c2fdaec8d20d"
+      }
+    },
+    {
+      "slug": "cafe-sticker-journal",
+      "baseName": "cold-sato-san-cafe-sticker-journal",
+      "description": "Create fictional café photo notes with date, sticker motif and caption, search saved entries and download the local archive.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "entries",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "caption",
+          "element": "textarea",
+          "maxlength": "150",
+          "value": "A quiet cafe."
+        },
+        {
+          "id": "sticker",
+          "element": "select",
+          "options": [
+            {
+              "value": "✿"
+            },
+            {
+              "value": "♡"
+            },
+            {
+              "value": "✧"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "search",
+          "element": "input",
+          "type": "search"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cafe-sticker-journal/cafe-sticker-journal.js": "d16dcad01ca9b004040a53675acb4f21be29343d9d43ba8bb3e11596d551fb07",
+        "cafe-sticker-journal/cafe-sticker-journal.css": "8e6cfaa1aeb794babe68a0b1c2248062ceb1317198cdb30d5987ba1e343f7b9b",
+        "cafe-sticker-journal/types/component.d.ts": "cdefda8000ccedcd1ae0b2987ac511ad8d1826591d5c8129e9c17e7da94dc680"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM contracts preserve native elements, IDs and option domains. Photo Club Roster uses neutral Member A–D documentation-only choices, excluding the original HTML/test host names. Original JS/CSS and type-only declarations stay exact. No HTML, artwork, audio or named franchise data are distributed."
+}
