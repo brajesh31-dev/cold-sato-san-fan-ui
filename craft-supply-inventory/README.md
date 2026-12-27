@@ -13,10 +13,10 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-cold-s
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](../docs/INSTALLATION.md):
+The proposed narrower v0.1.1 code-only GitHub Packages coordinate, **only after verified publication and visibility** and [authentication](../docs/INSTALLATION.md):
 
 ```sh
-npm install @brajesh31-dev/cold-sato-san-craft-supply-inventory@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/cold-sato-san-craft-supply-inventory@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+The narrower v0.1.1 candidate ships exact original JS/CSS and existing audited type-only declarations with package/license metadata. No HTML, illustrations, other media, examples, fixtures or neutral SVG substitutions are included; permitted compatible markup and visuals must be supplied by the integrator. Historical v0.1.0 artifacts remain unchanged; source and Pages keep existing artwork and rights notices. Public npm submission is deferred.
