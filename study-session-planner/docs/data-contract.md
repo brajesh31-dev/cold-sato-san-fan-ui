@@ -19,6 +19,10 @@ Initial summary: **0/60 MINUTES**. The source uses ephemeral local page state. D
 
 The executable example expects `#summary` to become `20/15 MINUTES · OVER`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Budget blank becomes zero and is invalid, yet existing tasks remain listed. Add validates trimmed nonempty task and integer duration1–120; invalid budget alone does not block Add and tasks may exceed the target (OVER). No duplicate-task rejection or clearing input on success. A failed Add status can remain stale after later success/removal; drawer updates summary not status. Row rebuild has no explicit focus restoration. Fictional local minute arithmetic only, no timer, notifications or real scheduling.
+
 ## State transitions and invariants
 
 Array task/minutes, title trimmed, integer minutes 1–120, budget integer 1–240. Sum; OVER when total exceeds budget, not a hard rejection.
