@@ -2,7 +2,7 @@
 
 The illustrated gallery uses warm café photography and school stationery imagery with sugar-blue, cream, pink and caramel accents. Preserve legible text and distinguish action state from visual decoration. Each component's design token file is a snapshot of its actual CSS custom properties; if a CSS update changes a token, update its contract too.
 
-The code-only distribution's neutral SVG artwork is an explicit fallback, never represented as the fan illustration. It leaves layout and interactions intact. To customize the packaged software, supply art you have permission to redistribute.
+Historical v0.1.0 neutral SVG artwork is an explicit fallback, never represented as the fan illustration. Proposed strict v0.1.1 excludes all artwork and HTML; fixed-art controls stay source-only. Consumers provide compatible markup and art they have rights to use; they must review actual layout and interactive states.
 
 ## Applying actual CSS tokens
 
