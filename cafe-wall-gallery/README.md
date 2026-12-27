@@ -13,10 +13,6 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-cold-s
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](../docs/INSTALLATION.md):
+For current eligibility and historical artifacts, see [installation](../docs/INSTALLATION.md).
 
-```sh
-npm install @brajesh31-dev/cold-sato-san-cafe-wall-gallery@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+Cafe Wall Gallery is held source-only for this new edition because its exact CSS references the existing WebP illustration asset. No new registry installation is offered for this chapter; the historical v0.1.0 artifacts, illustrated source and Pages retain the existing rights notices.
