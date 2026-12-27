@@ -20,6 +20,8 @@ The executable example expects `#summary` to become `1/4 PAIRS · 1 MOVES`. The 
 
 Fixed sequence Cake,Tea,Cookie,Tart,Cookie,Cake,Tart,Tea; open array, matched index Set, moves increment second distinct reveal. Matched buttons disable. Reset clears all.
 
+Second distinct reveal increments moves. Re-clicking the only open card does nothing. After a mismatch both cards remain shown until the next enabled-card activation, which first clears the open pair; even re-clicking one of those two cards starts a fresh single-card reveal. Reset restores the same fixed deck, not a shuffle.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 0/4 PAIRS · 0 MOVES |
