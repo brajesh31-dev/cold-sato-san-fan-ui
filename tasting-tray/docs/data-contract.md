@@ -22,6 +22,10 @@ Initial summary: **0/3 PLATES**. The source uses ephemeral local page state. Do 
 
 The executable example expects `#total` to become `5/12 tokens`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Selecting a dessert changes selection only, not tray. A plate button sets slot and calls Place. Moving a dessert clears old slot; replacement can discard previous occupant. Proposed snapshot is rejected if total exceeds12 fictional tokens; rejected placements and already-same-plate clicks do not push history. Reset pushes history even on an empty tray; successful clear pushes only when occupied. Undo restores plate array, not dessert/slot selection. Native disabled Undo is its only empty-history guard. Artwork previews rely on fixed original CSS local URL, so v0.1.1 is held. No purchase, food or nutritional guidance, or actual tasting service.
+
 ## State transitions and invariants
 
 Five dessert indices with token prices 5, 4, 3, 5, 2; three slots, null is empty. Successful placements, clears and reset save previous tray snapshots. Recomputed total must not exceed twelve.
