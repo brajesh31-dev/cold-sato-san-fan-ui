@@ -13,9 +13,9 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-cold-s
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The historical v0.1.0 illustrated source and registry records remain unchanged. The separately proposed v0.1.1 code-only artifact, pending individual eligibility and verification, contains exact original JS/CSS, vetted existing type-only declarations and necessary metadata/license/notices. It excludes host HTML, artwork (raster or neutral SVG), source examples and presentation files. Supply compatible same-origin host markup and independently authorized decoration; component browser script `.` or `./script.js`, stylesheet `./style.css`, type-only selector declarations `./types`; umbrella counterparts `./pastry-box-count`, `./pastry-box-count/style.css`, `./pastry-box-count/types` are proposed verified artifact boundaries, not a class or mount API. No public npm submission or new publication is asserted.
+The historical v0.1.0 illustrated source and registry records remain unchanged. The verified v0.1.1 GitHub code-only artifact contains exact original JS/CSS, vetted existing type-only declarations and necessary metadata/license/notices. It excludes host HTML, artwork (raster or neutral SVG), source examples and presentation files. Supply compatible same-origin host markup and independently authorized decoration; component browser script `.` or `./script.js`, stylesheet `./style.css`, type-only selector declarations `./types`; umbrella counterparts `./pastry-box-count`, `./pastry-box-count/style.css`, `./pastry-box-count/types` are verified artifact boundaries, not a class or mount API. The GitHub package v0.1.1 and named preview release are verified; public npm submission remains deferred.
 
-Only after exact eligible v0.1.1 artifact is visibly published and registry access is available:
+With appropriate GitHub Packages registry authentication, install the verified v0.1.1 artifact:
 
 ```sh
 npm install @brajesh31-dev/cold-sato-san-pastry-box-count@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
