@@ -27,11 +27,12 @@ If the managed browser installer is unavailable, an already-installed Chromium e
 | Original browser | 25 standalone panels + gallery at three widths | 78 actual interaction/viewport cases |
 | Example browser | independent iframe example for each panel, three widths | 75 verified fixture cases |
 | Source package | each of 25 + umbrella, clean temporary install/cache | 26 explicit offline archive installs |
-| Code-only staging | equivalent package set, neutral SVGs, SHA256/512 | 26 offline installs, approved archive paths |
-| Code-only browser & examples | same staged source and fixture behavior | 153 actual cases |
+| Historical v0.1.0 neutral staging | prior 26-package shape with HTML/SVG | historical source/neutral gate only |
+| Proposed strict v0.1.1 offline | 18 eligible + umbrella, three scope forms, SHA256/512 | 57 candidates if built, actual archive/export/byte verification |
+| Strict installed browser | 18 eligible, actual installed JS/CSS individual and umbrella | native state and response provenance, seven source-only holds |
 | Built Pages examples | explicit 205-file runtime/example artifact | 75 actual cases and 205 exact source bytes |
 
-These counts describe the implemented suite, not a claim that future runs cannot fail. Source and code-only production runtimes have zero npm dependencies. The browser development runtime is version/integrity locked and audited independently. Advisory audit and managed browser downloads require access to their official services. If an installer fails, record the failure, do not claim managed CI success based only on an already-installed local browser.
+These counts describe the implemented suite, not a claim that future runs cannot fail. Source runtimes have zero npm dependencies; the proposed strict original-code payload must retain that trait. The browser development runtime is version/integrity locked and audited independently. Advisory audit and managed browser downloads require access to their official services. If an installer fails, record the failure, do not claim managed CI success based only on an already-installed local browser.
 
 ## Targeted defect reproduction
 
@@ -59,6 +60,6 @@ Photo Contact Sheet uses generated buttons with text accessible names; its sampl
 
 ## Package archive evidence
 
-The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. The umbrella must contain the gallery and all component package entry points. Standalone artifacts must include their own sibling CSS/JS, art, metadata, fixture, example and tests. The neutral staged variant must include SVG replacement rather than fan WebPs.
+The offline gates use fresh temporary directories, explicit offline configuration, no lifecycle scripts, and validate installed files. Inspect archive names and content rather than relying on working local node_modules. Historical source archives contain gallery art and standalone entries; prior v0.1.0 neutral artifacts substituted SVG. Strict v0.1.1 is different: verify only 18 eligible runtime/type pairs, approved code docs/license and metadata; no HTML, art, example, named franchise data beyond identity or media. In each consumer form, require actual installed JS/CSS path and exact response bytes. Host markup and authorized fixture art are external to archive. Photo Club Roster receives synthetic inputs; seven fixed CSS artwork controls are absent entirely.
 
 Before dispatching any publication, ensure the checked archive is the actual one being published. Compute digest bytes and compare to generated manifests. A version conflict or mismatch is not resolved by overwriting. Read [release](RELEASE.md) for exact preflight and retry boundaries.
