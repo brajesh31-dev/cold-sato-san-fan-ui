@@ -17,6 +17,10 @@ Initial summary: **0/6 SELECTED**. The source uses ephemeral local page state. D
 
 The executable example expects `#summary` to become `2/6 SELECTED`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+The names are fixed sample labels, not file inputs or actual photo objects. With selected-only enabled, deselecting a displayed proof removes its button immediately; to restore access to all choices uncheck the filter. Summary counts all selections. The Set preserves selection insertion order for the existing local JSON export, independent of display order, and export is disabled while empty. Rebuilt buttons have no explicit focus restoration. No photo bytes, new images or exports generated.
+
 ## State transitions and invariants
 
 Six fixed print names; Set tracks selections. Only-selected filters visible buttons without deleting selections; export converts Set to insertion-order array.
