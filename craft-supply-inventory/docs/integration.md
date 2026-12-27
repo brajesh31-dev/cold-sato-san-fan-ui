@@ -13,10 +13,10 @@ npm pack ./craft-supply-inventory --offline --ignore-scripts --pack-destination 
 npm install --offline ./brajesh31-dev-cold-sato-san-craft-supply-inventory-0.1.0.tgz
 ```
 
-For the code-only GitHub Packages edition, see [installation](../../docs/INSTALLATION.md). Once published, authenticate and run:
+For the narrower v0.1.1 candidate, see [installation](../../docs/INSTALLATION.md). Only after actual publication and visibility are verified, authenticate and run:
 
 ```sh
-npm install @brajesh31-dev/cold-sato-san-craft-supply-inventory@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/cold-sato-san-craft-supply-inventory@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
 The HTML, CSS and JS are sibling files. Keep their relative paths and asset directory intact; do not import the script as a framework package. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
@@ -27,4 +27,4 @@ Serve the repository root with a local HTTP server and visit http://127.0.0.1:80
 
 A programmatic value assignment does not itself fire native form events; the tested harness dispatches bubbling input and change and invokes actual buttons. Keep component-specific options and asset paths intact. The full behavioral scenario checks additional transitions independently.
 
-After local archive installation, use node_modules/@brajesh31-dev/cold-sato-san-craft-supply-inventory/index.html, keeping its CSS, JavaScript and asset siblings. Serve the containing package folder to run its HTTP-backed examples. The optional code-only registry edition uses neutral artwork; substitute only appropriately licensed visuals.
+After installation of an existing illustrated local source archive (not the new code-only edition), use node_modules/@brajesh31-dev/cold-sato-san-craft-supply-inventory/index.html, keeping its CSS, JavaScript and asset siblings. Serve the containing package folder to run its HTTP-backed examples. The narrower v0.1.1 candidate ships exact original JS/CSS and existing audited type-only declarations with package/license metadata. No HTML, illustrations, other media, examples, fixtures or neutral SVG substitutions are included; permitted compatible markup and visuals must be supplied by the integrator. Historical v0.1.0 artifacts remain unchanged; source and Pages keep existing artwork and rights notices. Public npm submission is deferred.
