@@ -13,10 +13,10 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-cold-s
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The proposed narrower v0.1.1 code-only GitHub Packages coordinate, **only after verified publication and visibility** and [authentication](../docs/INSTALLATION.md):
+The verified narrower v0.1.1 original-code GitHub Packages coordinate, with [authentication](../docs/INSTALLATION.md):
 
 ```sh
 npm install @brajesh31-dev/cold-sato-san-menu-filter@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The narrower v0.1.1 candidate ships exact original JS/CSS and existing audited type-only declarations with package/license metadata. No HTML, illustrations, other media, examples, fixtures or neutral SVG substitutions are included; permitted compatible markup and visuals must be supplied by the integrator. Historical v0.1.0 artifacts remain unchanged; source and Pages keep existing artwork and rights notices. Public npm submission is deferred.
+The verified GitHub v0.1.1 edition ships exact original JS/CSS and existing audited type-only declarations with package/license metadata. No HTML, illustrations, other media, examples, fixtures or neutral SVG substitutions are included; permitted compatible markup and visuals must be supplied by the integrator. Historical v0.1.0 artifacts remain unchanged; source and Pages keep existing artwork and rights notices. Public npm submission is deferred.
