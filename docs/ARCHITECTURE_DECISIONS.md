@@ -20,9 +20,9 @@
 
 **Context:** Original fan-inspired artwork is part of the illustrated gallery but software licensing excludes that art and underlying anime property.
 
-**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Separate staging replaces WebPs with neutral geometric SVGs, rewrites relative references, validates code-only archive content and digests, and tests staged functionality again. Only explicit GitHub Packages registry and manual release workflows may publish intended code-only assets.
+**Decision:** Illustrations remain in the source checkout and verified Pages runtime. All source manifests are private to prevent accidental registry publication. Historical v0.1.0 separate staging replaced WebPs with neutral geometric SVGs, rewrote relative references and included HTML. Strict proposed v0.1.1 instead excludes all HTML and art, holds seven CSS-coupled controls, preserves exact 18 eligible JS/CSS pairs and existing vetted types, and verifies installed actual runtime. Only separately authorized verified publication may follow. Public npm staging is deferred.
 
-**Tradeoffs:** The neutral edition looks different but preserves interaction; local illustrated archive and registry edition have different visual rights boundaries. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
+**Tradeoffs:** The historical neutral edition looks different but preserved interaction. The stricter candidate deliberately has no complete gallery, markup or visual assets; consumers need compatible host documents and independently cleared presentation. Source and distribution have different rights boundaries. Automatic GitHub source archives remain associated with public source tags. Do not publish or change package visibility until scope, authentication and quota are verified.
 
 ## ADR-04 — verified main and independently reviewable paths
 
