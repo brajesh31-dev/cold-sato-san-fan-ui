@@ -22,7 +22,7 @@ Many controls have explicit state boundaries. Reserve buttons disable at zero se
 
 ## Can I install the artwork from a public npm registry?
 
-The illustrated source manifests are private to protect against accidental registry publishing. Offline local tarballs are tested. The optional GitHub Packages edition stages original code plus neutral SVGs and requires verified publication and authentication. No public npmjs.org publishing. See [package editions](PACKAGES.md).
+The illustrated source manifests are private to protect against accidental registry publishing. Offline local tarballs are tested. The historical v0.1.0 edition used neutral SVGs and HTML. Proposed strict v0.1.1 contains only audited original JS/CSS, existing vetted type-only declarations and approved code documents/license/metadata, no HTML or artwork. Seven coupled controls remain source-only. New release/registry visibility requires verification; public npm staging is deferred. See [package editions](PACKAGES.md).
 
 ## Do tests prove every interaction is accessible and secure?
 
