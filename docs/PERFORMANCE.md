@@ -18,7 +18,7 @@ No benchmark score is claimed. On a local server, inspect devtools network reque
 - Ensure filters do not trigger unintended network calls or external images.
 - Check any new CSS animations with reduced-motion enabled; avoid gratuitous effects.
 
-The 26 source WebP illustrations are intentional project assets, while code-only artifact staging substitutes neutral SVGs. Replacing fan artwork is a distribution boundary, not a reason to optimize by deleting tested assets from the source gallery.
+The 26 source WebP illustrations are intentional project assets, while historical v0.1.0 staging substituted neutral SVGs. Proposed strict v0.1.1 excludes imagery and markup and holds seven coupled controls. The distribution boundary is not a reason to delete tested assets from source gallery.
 
 ## Maintenance implications
 
