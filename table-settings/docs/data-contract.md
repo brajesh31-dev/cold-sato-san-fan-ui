@@ -17,6 +17,10 @@ Initial summary: **0/4 SET**. The source uses ephemeral local page state. Do not
 
 The executable example expects `#summary` to become `2/4 SET`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Selecting a color does not alter a place until its generated button is activated. Selecting the Clear option (native value 0) and clicking can unset a place; changing the color of an already occupied place does not raise count. Reset clears all four places while retaining current selected setting. Render recreates buttons and explicitly focuses the clicked replacement. No real table reservation, meal service or order.
+
 ## State transitions and invariants
 
 Four numeric slots: zero empty, one blue, two pink, three cream. Clicking a slot replaces only that slot with selected token; reset clears all.
