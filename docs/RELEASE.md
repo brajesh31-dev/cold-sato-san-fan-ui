@@ -1,48 +1,35 @@
-# Release process
 
-The only upstream branch is main. A release tag marks an exact verified commit; a tag is not another branch. Do not create releases from unverified revisions or overwrite an existing version.
+# Release process and verification
 
-1. Run source, browser, example, security and archive checks; review changelog and scope of license.
-2. Dispatch "Publish verified code-only release" manually from main after the checks pass. The workflow stages code-only packages, validates each archive, creates checksums, and creates a GitHub release at the exact commit (v0.1.0 for the first candidate).
-3. Confirm the release tag, asset count and checksums on GitHub.
-4. Dispatch "Publish code-only GitHub Packages" manually from main. It validates staged archives and checks registry state before publishing; matching already-existing archives may be skipped on a retry, differing archives fail. No public npm registry publish.
-5. Verify package metadata/visibility, version and actual install with authorized credentials. Never claim publication before verification.
+## Preserve historical v0.1.0
 
-Explicit release attachments and code-only registry archives exclude fan WebPs. GitHub itself also offers automatic source archives for a release tag; those may contain the already-public source artwork and are not the reusable software-only package assets. The code-only registry archives exclude fan WebPs and use neutral geometric SVGs. The underlying anime IP and illustrations remain excluded from MIT.
+The prior neutral-art/HTML edition and existing public package/release versions remain unchanged. The v0.1.0 umbrella release has 28 historical assets. Do not infer current package visibility or new version availability from old release links. GitHub-generated source archives for a tag may include the original public source art and are not reusable strict code-only assets. The historical staging/publisher scripts are not the new strict distribution gate; do not invoke the old publisher.
 
-## Preflight checklist for maintainers
+## Proposed separate v0.1.1
 
-| Check | Evidence or stop condition |
-| --- | --- |
-| Branch/head | sole main, expected verified commit and append history |
-| CI | passing final Pages verify/deploy workflow |
-| Source archive | 26 clean explicit offline installs |
-| Staged code-only | 26 archives; neutral SVG only, checked paths and digests |
-| Audit | locked development dependency advisory result; investigate findings |
-| Existing release/package | inspect exact version and integrity; never overwrite |
-| Package destination | explicit GitHub registry only, authorized scope, quota and visibility |
-| Secrets | CI-scoped credentials only, temporary npm configuration, no committed token |
+The source gallery keeps 25 working controls and 26 illustrations. Verify 18 eligible component runtime pairs and existing vetted type declarations plus one umbrella; exclude seven CSS WebP-coupled controls entirely. See [Package editions](PACKAGES.md). Photo Club Roster is generic code; named source HTML and fixtures stay source-only. Source manifests remain private, separate from candidate manifests.
 
-The protected distribution workflow is product-specific: it creates a separate code-only stage, runs source/neutral browser and embedding tests, installs archives offline and checks SHA512 integrity. Explicit attachments contain source code and neutral decoration, not third-party fan art. Keep original art in the already-public source repository with the notice. Source manifests are private to prevent accidental public registry publication.
+Build into fresh output for each of the approved three destination/scope forms: 19 artifacts per form (57 total if independently built). Strict archive contains audited JS/CSS, existing type-only declarations, approved code-focused docs, license and package metadata. No HTML, fan art, neutral replacements, examples, named franchise data beyond required identity, audio/media, development tools or credentials. Compare original bytes, inspect tar allowlist, export paths, package identity and archive hashes. Install actual archive in isolated offline consumer with lifecycle scripts disabled.
 
-## Failure handling and retry
+## Test matrix
 
-If a workflow is interrupted, inspect current exact GitHub state before retry. For an existing release tag verify target commit and assets, never overwrite simply to make a green status. For package lookup, distinguish matching version and integrity, missing version, and auth or network error. The publisher only treats explicit not-found as a candidate for publication; matching published archive integrity may be skipped; a differing archive is a hard failure. Do not attempt alternate credentials, public npm registry or forced branch updates. Verify every result after dispatch.
+| Layer | Required evidence |
+|---|---|
+| Source integrity | exact SHA, 25 native component contracts, unchanged artwork/runtime where not modified |
+| Browser source | 78 source component/gallery viewport cases and 75 example cases from existing suite |
+| Private source archive | historical 26 illustrated-source offline installs, separate from candidate proof |
+| Strict archive | 19 per destination/scope, exact byte and export verification |
+| Strict installed browser | eligible 18 in individual and umbrella forms, actual installed JS/CSS path and byte provenance; host fixtures excluded from archive |
+| Pages | actual verified build/deploy at exact SHA and separately checked live routes |
+| Security | actual static, dependency/advisory and hosted results; note untested boundaries |
+| Publication | separate authorized GitHub release/package artifact identities, exact target SHA, version, digest and visibility |
 
-## Visibility and cost
+Do not mark failed or skipped gate as passed. A source browser pass, managed browser installer result, offline archive success, Pages deployment and public registry availability are independent evidence.
 
-Personal GitHub package defaults may be private. Repository visibility does not automatically establish package visibility. Public conversion must be authorized because GitHub documents that it cannot be reversed to private. Check current billing usage and quota before publishing private packages. Do not authorize paid consumption on the owner's behalf merely because a repository release was requested.
+## Before an authorized action
 
-The intended commands in component READMEs are conditional on actual publication. Keep local archive installation instructions usable independently.
+Use reviewed exact-SHA gate and explicit maintainer-approved destination. Record exact package inventory, version, digest, target commit and authorization. Public npm staging remains deferred; do not use a source npm publish, stage/upload, alternate registry credential, public npm workflow or bypass of platform approval/2FA. Verify available quota and visibility implications before an independently approved publication; repository visibility is not package visibility. Do not incur charges or irreversible visibility changes without appropriate approval.
 
-## Distribution contents and verification
+If a new package or release is authorized, independently verify each named artifact and report only actual responses, release tag, digest and availability. Do not overwrite existing tag or package version. For failures distinguish explicit not-found from auth/network error; a different digest is not a retry opportunity. Stop the affected operation and preserve evidence. A new build from a corrected commit requires new verification rather than silently replacing tested bytes.
 
-A release candidate consists of 25 standalone packages and one umbrella archive. The code-only staging command validates an empty destination, copies source allowlisted paths from manifests, replaces the source WebP assets with neutral geometric SVGs and updates reference suffixes. It sets explicit GitHub registry metadata for the staged manifests. The original illustrated manifests remain private and unchanged.
-
-The stage then packs each actual directory and installs each archive into a separate temporary location in offline mode. It checks essential entry, style, script, license and neutral artwork files, excludes WebPs and forbidden generated/private files, computes SHA256 and SHA512 digests, and records them in the archive manifest. Repeat full component/gallery tests and fixture tests against staged root. An illustrated-source success alone is insufficient, because the neutral edition can otherwise have rewritten path or missing asset regressions.
-
-The workflows require explicit manual confirmation strings documented in their dispatch UI. The release workflow validates that the tag does not already exist, attaches the verified code-only tarballs plus checksum and package index, and targets the tested commit. The package workflow uses only CI-provided credentials for GitHub's registry, checks version and integrity, and validates published metadata. No token should enter the source repository or logs.
-
-## Post-publication checklist
-
-Confirm exact release tag target, attachment count and checksum listing before reporting. For each intended registry package, verify scope, name, version, digest, visibility and an authorized install. If the owner requests only the umbrella, do not silently publish component packages beyond scope. Document actual publication outcome and any blocked portions. For a future release, version changes must be real and tested rather than overwriting an immutable prior artifact. Link the successful gallery from About only after live verification.
+Record exact SHA, verified URLs, digests, publication status and held components in subsequent changelog; distinguish offline prep, GitHub package visibility, named release content and npm staging. Refer to [Testing](TESTING.md) and [Security](../SECURITY.md).
