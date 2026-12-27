@@ -15,15 +15,15 @@ Open `http://127.0.0.1:8080`. The default gallery searches and previews independ
 
 ## Historical local and registry editions
 
-The source manifests are private. Historical illustrated local packs and v0.1.0 neutral replacement artwork/HTML archives have distinct payloads; preserve any existing release versions, including the umbrella release's 28 assets. They are not the proposed strict v0.1.1 code-only contract. If you already possess a verified older archive, use its exact manifest and installed paths; do not assume active registry availability from its version.
+The source manifests are private. Historical illustrated local packs and v0.1.0 neutral replacement artwork/HTML archives have distinct payloads; preserve any existing release versions, including the umbrella release's 28 assets. They are not the verified strict v0.1.1 code-only contract. If you already possess a verified older archive, use its exact manifest and installed paths; do not assume active registry availability from its version.
 
-## Proposed strict local archives
+## Verified original-code archives
 
 Use a clean scratch consumer, only after the archive has been prepared and its exact source commit and digest verified:
 
     npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
-Example candidate identities are @brajesh31-dev/cold-sato-san-fan-ui@0.1.1 (umbrella) and @brajesh31-dev/cold-sato-san-menu-filter@0.1.1 (individual). Tasting Tray is source-only in the new version, with six other fixed CSS art dependencies held. The complete inventory is in [Package editions](PACKAGES.md). Unlike old v0.1.0, the strict package does not contain index.html, artwork, neutral SVG replacements, example pages or complete gallery.
+Example verified GitHub identities are @brajesh31-dev/cold-sato-san-fan-ui@0.1.1 (umbrella) and @brajesh31-dev/cold-sato-san-menu-filter@0.1.1 (individual). Tasting Tray is source-only in the new version, with six other fixed CSS art dependencies held. The complete inventory is in [Package editions](PACKAGES.md). Unlike old v0.1.0, the strict package does not contain index.html, artwork, neutral SVG replacements, example pages or complete gallery.
 
 The runtime is an IIFE expecting specific document-level IDs. For Menu Filter, supply compatible host markup based on [the source HTML](../menu-filter/index.html), including category select, name query, menu list and summary; inspect exact selectors in [the script](../menu-filter/menu-filter.js) and retain native labels. Use a separate isolated document and defer the installed script until markup is ready. Load exact installed JS and CSS paths, never fallback to source code while claiming package verification. Existing type declarations describe DOM selector and fixture types only.
 
@@ -48,3 +48,11 @@ The shortest working development setup is the original checkout and an HTTP serv
 ## Development tooling
 
 Browser automation uses the pinned development-only runtime under tools/test-runtime; production source has no npm dependency. Follow [Testing](TESTING.md) for exact limitations if the managed installer is unavailable. A registry release is not a prerequisite for using the illustrated source. See [theme customization](THEME_CUSTOMIZATION.md), [worked tutorials](TUTORIAL_CAFE.md) and [FAQ](FAQ.md).
+
+## Verified GitHub Packages
+
+With appropriate registry authentication:
+
+    npm install @brajesh31-dev/cold-sato-san-fan-ui@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
+
+See the [verified inventory](STAGING-INVENTORY.md) and individual component guides.
