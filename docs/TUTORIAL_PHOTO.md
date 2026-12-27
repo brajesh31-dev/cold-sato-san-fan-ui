@@ -30,4 +30,4 @@ From a local server, load the crop panel's [example](../pastry-crop-frame/exampl
 
 ## Practical accessibility review
 
-Check the interactive fields at 930/390/320 pixels. Use native range arrow keys, inspect numeric summaries, and avoid relying on hue alone. Compare original and neutral SVG editions; neither must impede understandable feedback. Read [accessibility](ACCESSIBILITY.md) for a manual test plan.
+Check the interactive fields at 930/390/320 pixels. Use native range arrow keys, inspect numeric summaries, and avoid relying on hue alone. Use the original source for image-dependent photo previews. The historical neutral edition is distinct; proposed strict v0.1.1 includes only generic eligible controls and no artwork or HTML. Five CSS-coupled photo panels remain source-only, while Photo Contact Sheet generic selection/export code is eligible with host-supplied compatible markup. Check understandable feedback in either source or installed host context. Read [accessibility](ACCESSIBILITY.md) for a manual test plan.
