@@ -17,6 +17,10 @@ Initial summary: **0/4 READ**. The source uses ephemeral local page state. Do no
 
 The executable example expects `#summary` to become `1/4 READ`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Selected filter affects visible rows only; the summary always counts completed titles over all four. Clear empties completion Set, preserves filter, and can leave Read view empty until selecting All/Unread. Toggle or filter rebuilds checkbox DOM without explicit focus restoration. Checking in Unread or unchecking in Read immediately removes the row. No real reading or lending records.
+
 ## State transitions and invariants
 
 Four fixed titles, Set stores completed title strings. All/Read/Unread filters; summary read/all, not visible count. Clear empties completion.
