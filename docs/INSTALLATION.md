@@ -12,61 +12,39 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 Open `http://127.0.0.1:8080`. The default gallery searches and previews independent panels. A component HTML file may also be opened directly; local fixture examples require HTTP. No build step or authentication is required.
 
-For local archives, from the repository root:
 
-```sh
-npm pack ./tasting-tray --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-cold-sato-san-tasting-tray-0.1.0.tgz --ignore-scripts
-```
+## Historical local and registry editions
 
-For the umbrella illustrated package replace `./tasting-tray` with `.` and use the corresponding archive filename.
+The source manifests are private. Historical illustrated local packs and v0.1.0 neutral replacement artwork/HTML archives have distinct payloads; preserve any existing release versions, including the umbrella release's 28 assets. They are not the proposed strict v0.1.1 code-only contract. If you already possess a verified older archive, use its exact manifest and installed paths; do not assume active registry availability from its version.
 
-## GitHub Packages (code-only edition)
+## Proposed strict local archives
 
-Only when the release and package version are visible in GitHub, configure npm authentication with a GitHub classic PAT with the minimum `read:packages` permission to your local environment. Do not enter the token in project source or share it. In your user-level npm configuration use an environment-variable reference, not a literal token:
+Use a clean scratch consumer, only after the archive has been prepared and its exact source commit and digest verified:
 
-```ini
-@brajesh31-dev:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
-```
+    npm install --offline --ignore-scripts --no-package-lock /path/to/verified-code-only.tgz
 
-Set NODE_AUTH_TOKEN privately by your normal secret-management approach and run:
+Example candidate identities are @brajesh31-dev/cold-sato-san-fan-ui@0.1.1 (umbrella) and @brajesh31-dev/cold-sato-san-menu-filter@0.1.1 (individual). Tasting Tray is source-only in the new version, with six other fixed CSS art dependencies held. The complete inventory is in [Package editions](PACKAGES.md). Unlike old v0.1.0, the strict package does not contain index.html, artwork, neutral SVG replacements, example pages or complete gallery.
 
-```sh
-npm install @brajesh31-dev/cold-sato-san-fan-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-npm install @brajesh31-dev/cold-sato-san-tasting-tray@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
+The runtime is an IIFE expecting specific document-level IDs. For Menu Filter, supply compatible host markup based on [the source HTML](../menu-filter/index.html), including category select, name query, menu list and summary; inspect exact selectors in [the script](../menu-filter/menu-filter.js) and retain native labels. Use a separate isolated document and defer the installed script until markup is ready. Load exact installed JS and CSS paths, never fallback to source code while claiming package verification. Existing type declarations describe DOM selector and fixture types only.
 
-Every component has its exact command in the catalog and its README. Use the installed HTML, CSS and JS together; this is static software, not a framework module with an import API. The registry package contains neutral decorative art; browse Pages for the unofficial illustrated version.
+The umbrella uses component subfolders; an individual package uses root-level slug.js/css. Verify actual manifest exports. The consumer owns markup and accessibility and must supply independently cleared art if desired. The source gallery and local examples can still be run from the checkout separately.
 
-[Official authentication details](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry).
+## Registry availability
 
-## Using a local archive in a separate project
-
-To consume the illustrated source package without a registry, create a separate empty working directory and install the actual archive you prepared with explicit offline flags. Keep your own package.json separate from the source repository. The installed component contains index.html, sibling stylesheet/script, assets, manifest, documentation, examples and contracts. Its JavaScript expects that component's markup; it is not a framework import API. Serve the containing directory over local HTTP when running the example's local JSON fixture.
-
-You can also install the umbrella archive, which includes each named component folder and gallery. Its gallery links expect those folder names. Do not move only a single script or copy one HTML file without relative dependencies.
+Only when the exact new version has been authorized, independently published and verified visible, use its actual approved registry identity. GitHub package authentication may require the minimum read:packages permission; use local secure credentials and registry-specific configuration, never commit a token or request one in a public issue. Consult [official authentication details](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry). Public npm staging is deferred. Do not switch registry destinations or bypass authorization if a package is unavailable.
 
 ## Verify and troubleshoot
 
-- Direct standalone HTML should load native runtime and art from relative paths; examples and gallery preview are best tested through HTTP.
-- An output of Expected but no matching model indicates a fixture or source mismatch; compare actual selector value and native event events.
-- Missing image indicates path or package allowlist issue. Inspect installed paths and the appropriate edition; code-only packages intentionally substitute SVG.
-- An npm authentication or version mismatch for GitHub registry does not invalidate offline archives. Verify publication first, then use correct scoped registry authentication.
-- Never request another developer's PAT in an issue report or paste literal tokens in project files. Use authorized local secret storage and the documented registry host.
-
-See [package editions](PACKAGES.md), [theme customization](THEME_CUSTOMIZATION.md), [worked tutorials](TUTORIAL_CAFE.md) and [FAQ](FAQ.md).
+- A failed source illustration request implies a path problem. A strict package intentionally has no art or HTML; no missing placeholder should be patched into its payload.
+- Compare browser resource responses to exact installed source bytes and check native scenario outputs. Source fixture success alone does not prove installed provenance.
+- An authentication or version mismatch does not invalidate offline preparation, nor does successful offline installation prove public availability.
+- For source examples, use local HTTP, since file URLs may block relative fixture fetch. The component standalone source does not need the example fixture.
 
 ## Local example walk-through: from checkout to one component
 
 The shortest working development setup is the original checkout and an HTTP server bound to loopback. After cloning, launch the server from repository root. Navigate to the Tasting Tray standalone URL and choose a dessert, then a plate; expected total updates. Visit its example page, wait for Ready and activate Run sample, which tests a separate clean instance in an iframe. Reload if you repeat it. The gallery preview and example each load independent page state.
 
-If extracting a standalone archive, inspect its installed index.html and retain all relative siblings. For example, the Tasting Tray's script looks up slots, desserts, total and status in the companion markup; loading that script into arbitrary unrelated HTML does not expose an exported JavaScript constructor. To embed in a host project without modifying markup, keep the component folder together and use the local iframe pattern in its integration guide.
 
-If importing the umbrella collection, serve its root and retain all component folders. The gallery's chapter records are relative to that root. If running a JSON-backed example off file URLs fails to load its fixture, use HTTP; the underlying standalone HTML remains independent of the JSON fixture.
+## Development tooling
 
-## Distinguish development and runtime dependencies
-
-Production panels require no npm runtime dependency and install offline from local archives. Browser automation is optional development tooling under tools/test-runtime; its separate locked dependency must be installed from its verified source and managed browser downloaded when available. It is not included as a runtime requirement for gallery visitors. Follow [testing](TESTING.md) for checks and exact limitations if the installer is unavailable.
-
-The code-only GitHub Packages version is not a prerequisite to use the illustrated source. If registry publication or visibility is pending, use the local archive route; do not attempt a different registry host or bypass package authentication.
+Browser automation uses the pinned development-only runtime under tools/test-runtime; production source has no npm dependency. Follow [Testing](TESTING.md) for exact limitations if the managed installer is unavailable. A registry release is not a prerequisite for using the illustrated source. See [theme customization](THEME_CUSTOMIZATION.md), [worked tutorials](TUTORIAL_CAFE.md) and [FAQ](FAQ.md).
