@@ -13,10 +13,12 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-cold-s
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](../docs/INSTALLATION.md):
+The historical v0.1.0 illustrated source and registry records remain unchanged. The separately proposed v0.1.1 code-only artifact, pending individual eligibility and verification, contains exact original JS/CSS, vetted existing type-only declarations and necessary metadata/license/notices. It excludes host HTML, artwork (raster or neutral SVG), source examples and presentation files. Supply compatible same-origin host markup and independently authorized decoration; component browser script `.` or `./script.js`, stylesheet `./style.css`, type-only selector declarations `./types`; umbrella counterparts `./study-session-planner`, `./study-session-planner/style.css`, `./study-session-planner/types` are proposed verified artifact boundaries, not a class or mount API. No public npm submission or new publication is asserted.
+
+Only after exact eligible v0.1.1 artifact is visibly published and registry access is available:
 
 ```sh
-npm install @brajesh31-dev/cold-sato-san-study-session-planner@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+npm install @brajesh31-dev/cold-sato-san-study-session-planner@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+The existing illustrated source retains its original rights notice and source paths.
