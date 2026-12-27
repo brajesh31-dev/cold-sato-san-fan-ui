@@ -23,6 +23,8 @@ The executable example expects `#total` to become `4 tokens`. The [typed selecto
 
 Price table Tea=2, Cookie=3 and Cake=5 fictional tokens. Quantity map increments on add, decrements on removal; zero quantity deletes key. Total is sum of price×quantity.
 
+Rows follow the quantity map insertion order. Decrement to zero removes the key; adding that item again puts it at the end. Export preserves the current row order with each row token subtotal (not a separate receipt total field). This is invented token arithmetic, not payment.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 0 ITEMS |
