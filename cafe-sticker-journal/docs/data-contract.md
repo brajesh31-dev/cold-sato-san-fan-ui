@@ -25,6 +25,8 @@ The executable example expects `#summary` to become `0/1 NOTES`. The [typed sele
 
 Array date/caption/sticker; date and trimmed caption required. Save appends then clears caption. Search lowercases substring; removal by object identity; export all entries.
 
+Search is case-insensitive but not trimmed; spaces remain part of the query. Successful Save clears caption only, preserves date/sticker and search, so the newly saved record may remain hidden by the current filter. Export is enabled by total saved records, not visible matches; an earlier validation message remains until overwritten or reload.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 0/0 NOTES |
