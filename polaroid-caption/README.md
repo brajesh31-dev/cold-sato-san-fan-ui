@@ -13,6 +13,6 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-cold-s
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The historical illustrated v0.1.0 source/registry records remain unchanged, including their rights notice. This component is held out of the separate proposed v0.1.1 code-only release because exact original CSS includes a fixed source WebP artwork reference. Removing raster files alone would leave a broken or artwork-dependent runtime. The original gallery remains the illustrated source; no new registry install is offered, and public npm submission remains deferred.
+The historical illustrated v0.1.0 source/registry records remain unchanged, including their rights notice. This component is held out of the separate verified v0.1.1 code-only release because exact original CSS includes a fixed source WebP artwork reference. Removing raster files alone would leave a broken or artwork-dependent runtime. The original gallery remains the illustrated source; no new registry install is offered, and public npm submission remains deferred.
 
 The existing illustrated source retains its original rights notice and source paths.
