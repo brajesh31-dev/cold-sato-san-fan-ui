@@ -13,7 +13,7 @@ npm pack ./photo-lighting --offline --ignore-scripts --pack-destination .
 npm install --offline ./brajesh31-dev-cold-sato-san-photo-lighting-0.1.0.tgz
 ```
 
-The historical illustrated v0.1.0 source/registry records remain unchanged, including their rights notice. This component is held out of the separate proposed v0.1.1 code-only release because exact original CSS includes a fixed source WebP artwork reference. Removing raster files alone would leave a broken or artwork-dependent runtime. The original gallery remains the illustrated source; no new registry install is offered, and public npm submission remains deferred.
+The historical illustrated v0.1.0 source/registry records remain unchanged, including their rights notice. This component is held out of the separate verified v0.1.1 code-only release because exact original CSS includes a fixed source WebP artwork reference. Removing raster files alone would leave a broken or artwork-dependent runtime. The original gallery remains the illustrated source; no new registry install is offered, and public npm submission remains deferred.
 
 The HTML, CSS and JS are sibling files. Keep their relative paths and asset directory intact; do not import the script as a framework package. The DOM contract for the sample is in [controls.json](../contracts/controls.json) and [component.d.ts](../types/component.d.ts).
 
