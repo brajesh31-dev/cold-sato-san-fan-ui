@@ -193,6 +193,6 @@ See [Contributing](CONTRIBUTING.md), [Code of conduct](CODE_OF_CONDUCT.md), [sup
 
 ## Verified release and archive inventory
 
-The [distribution inventory](docs/STAGING-INVENTORY.md) records 19 new public GitHub package versions, 19 named prereleases and all 57 matching release attachments. Historical v0.1.0 versions and the 28-attachment umbrella release remain intact. The 38 public npm scope archives are prepared offline, not submitted. The Pages build generated and deployed 51 canonical routes; the initial direct sitemap request returned HTTP 404, and direct-route availability was not established at that checkpoint.
+The [distribution inventory](docs/STAGING-INVENTORY.md) records 19 new public GitHub package versions, 19 named prereleases and all 57 matching release attachments. Historical v0.1.0 versions and the 28-attachment umbrella release remain intact. The 38 public npm scope archives are prepared offline, not submitted. The Pages build generated and deployed 51 canonical routes; after the final deployment, the public sitemap, all 51 canonical pages and robots.txt returned HTTP 200.
 
     npm install @brajesh31-dev/cold-sato-san-fan-ui@0.1.1 --registry=https://npm.pkg.github.com --ignore-scripts
