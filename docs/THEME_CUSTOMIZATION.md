@@ -16,7 +16,7 @@ At [Photo Border](../photo-border/index.html), use the component's own range and
 
 ## 3. Artwork boundaries
 
-The source repository contains original generated fan-inspired imagery. Copyright and underlying anime property are excluded from the software-only MIT grant. The code-only edition stages neutral geometric SVGs, rewrites relative artwork references and publishes only separately staged assets. When customizing reusable software for distribution supply your own appropriately licensed artwork and update attribution; never redistribute fan imagery under a blanket software license.
+The source repository contains original generated fan-inspired imagery. Copyright and underlying anime property are excluded from the software-only MIT grant. The historical v0.1.0 neutral edition staged geometric SVGs and rewrote relative artwork references. Strict v0.1.1 omits HTML, fan and replacement art; seven CSS-art dependent controls remain source-only rather than modifying runtime. When customizing reusable software for distribution supply your own appropriately licensed artwork and update attribution; never redistribute fan imagery under a blanket software license.
 
 ## 4. Verification checklist
 
