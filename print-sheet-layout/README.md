@@ -13,10 +13,6 @@ Install an existing local archive: `npm install --offline ./brajesh31-dev-cold-s
 - [Data contract](docs/data-contract.md) · [troubleshooting](docs/troubleshooting.md)
 - [Behavioral browser test](tests/interaction.cjs) · [contract test](tests/contract.test.cjs)
 
-The intended code-only GitHub Packages installation command, **after publication** and [authentication](../docs/INSTALLATION.md):
+The historical illustrated v0.1.0 source/registry records remain unchanged, including their rights notice. This component is held out of the separate proposed v0.1.1 code-only release because exact original CSS includes a fixed source WebP artwork reference. Removing raster files alone would leave a broken or artwork-dependent runtime. The original gallery remains the illustrated source; no new registry install is offered, and public npm submission remains deferred.
 
-```sh
-npm install @brajesh31-dev/cold-sato-san-print-sheet-layout@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
-```
-
-The code-only edition ships neutral decoration instead of anime fan illustrations; source and Pages retain the original fan-inspired art with the existing rights notice.
+The existing illustrated source retains its original rights notice and source paths.
