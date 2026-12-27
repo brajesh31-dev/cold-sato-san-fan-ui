@@ -22,6 +22,8 @@ The executable example expects `#summary` to become `1 LABELS`. The [typed selec
 
 Array of name/value pairs. Name trimmed and case-insensitively unique; value integer from one through twenty. Remove deletes row.
 
+Names are trimmed, and uniqueness compares lowercase forms; surrounding spaces and case cannot create a second identical label. Values must be integers from 1 to 20, including after numeric coercion. Successful add does not reset the fields or clear a previous invalid/duplicate status; check actual list and count.
+
 | Observable baseline | Expected |
 | --- | --- |
 | Initial summary | 0 LABELS |
