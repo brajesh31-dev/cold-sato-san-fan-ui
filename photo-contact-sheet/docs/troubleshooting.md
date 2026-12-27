@@ -4,7 +4,7 @@
 
 Expected result: `#summary` contains `2/6 SELECTED`. If it differs, compare the [scenario](../examples/scenario.json) and [initial-state fixture](../tests/fixtures/initial-state.json). Confirm that the expected native form event was dispatched (a programmatic value assignment alone does not fire input/change).
 
-**Illustration missing?** Check that `assets/photo-contact-sheet.webp` exists in the illustrated source checkout; the code-only package intentionally substitutes neutral decoration and uses its own staged asset paths.
+**Illustration missing?** Check that `assets/photo-contact-sheet.webp` exists in the illustrated source checkout; the proposed exact v0.1.1 code-only artifact intentionally includes no host HTML, raster art or neutral SVG; supply compatible host markup and independently authorized decoration separately.
 
 **No export?** If this control supports exporting, confirm the browser permits user-initiated downloads and inspect the download shelf. Never paste real personal information into these fictional demos.
 
