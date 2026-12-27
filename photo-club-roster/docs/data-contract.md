@@ -18,6 +18,10 @@ Initial summary: **0 ASSIGNED**. The source uses ephemeral local page state. Do 
 
 The executable example expects `#summary` to become `2 ASSIGNED`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Member and role are read directly from host select values; the JS does not embed the illustrated source roster. An existing member can update its role provided no other member has it. Rejected assignment sets status; successful later edits or removal do not explicitly clear it, so compare actual roster and count rather than an old message. Each redraw recreates rows without explicit focus restoration. Provide independently authorized neutral fictional member labels in a compatible host, not real people or franchise names. No role assignment, access control or personal record service.
+
 ## State transitions and invariants
 
 Object maps fictional member to one role; role cannot be held by another member. Assigning existing member to free new role replaces record.
