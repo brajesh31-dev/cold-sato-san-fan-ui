@@ -20,6 +20,10 @@ Initial summary: **1/1 · 100%**. The source uses ephemeral local page state. Do
 
 The executable example expects `#summary` to become `3/4 · 150%`. The [typed selectors](../types/component.d.ts), [control contract](../contracts/controls.json) and [expected result fixture](../tests/fixtures/expected-state.json) are generated against the implemented DOM and checked by tests. They document stable integration points, not a network API.
 
+## Source-specific edge behavior
+
+Ratio is assigned as CSS aspect-ratio, zoom as scale(zoom/100), and x as horizontal transform-origin percent with vertical origin fixed at 50%. These are visual CSS controls on the existing decorative source image, not a crop/retouched raster file. Export writes only ratio, numeric zoom and numeric x as local JSON; no image data or export was generated in this review. Exact CSS includes the existing source artwork URL, so this panel remains held from the proposed code-only release.
+
 ## State transitions and invariants
 
 Ratio string, numeric zoom, x origin are read from inputs. CSS aspectRatio controls frame; transform scales original illustration; transformOrigin x% 50%.
